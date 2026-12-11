@@ -4,22 +4,22 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="The personal blog of Lukas Santosuosso — three posts: The Day I Met Ryan Trahan, I Was Born for This, and El Salvador." />
+    <meta name="description" content="The personal blog of Lukas Santosuosso — three posts: I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket, We Climbed One Volcano and Watched Another Erupt All Night, and Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub." />
     <meta property="og:type" content="article" />
-    <meta property="og:title" content="The Day I Met Ryan Trahan — Lukas Santosuosso" />
-    <meta property="og:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how that small moment connects to a volcano hike, a new friendship, and help for his sister Isabella." />
+    <meta property="og:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
+    <meta property="og:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
     <meta property="og:image" content="assets/lukas-ryan-trahan.jpg" />
     <meta property="og:image:alt" content="A young Lukas Santosuosso in an orange hoodie standing with YouTuber Ryan Trahan outside a brick storefront." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="The Day I Met Ryan Trahan — Lukas Santosuosso" />
-    <meta name="twitter:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how that small moment connects to a volcano hike, a new friendship, and help for his sister Isabella." />
+    <meta name="twitter:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
+    <meta name="twitter:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
     <meta name="twitter:image" content="assets/lukas-ryan-trahan.jpg" />
     <meta name="twitter:image:alt" content="A young Lukas Santosuosso in an orange hoodie standing with YouTuber Ryan Trahan outside a brick storefront." />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <title>Lukas Santosuosso — Blog</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
       body { padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)); }
@@ -102,8 +102,39 @@
         white-space: nowrap;
       }
 
+      /* ---------- Post index ---------- */
+      .post-index {
+        border-bottom: 1px solid var(--line);
+        padding: 1.1rem 0 1.2rem;
+      }
+      .post-index .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.4rem; }
+      .post-index h2 {
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 0.8rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+        margin: 0;
+      }
+      .post-index ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.35rem 1.4rem;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 0.95rem;
+        font-weight: 600;
+      }
+      .post-index a { color: var(--ink); text-decoration: none; }
+      .post-index a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+      .post-index .idx-date { color: var(--ink-faint); font-weight: 500; font-size: 0.85rem; margin-left: 0.35rem; }
+
       /* ---------- Article ---------- */
       article { padding: 2.5rem 0 1rem; }
+      article.post { border-top: 1px solid var(--line); margin-top: 1rem; }
       .post-label {
         font-family: "Archivo", system-ui, sans-serif;
         font-size: 0.8rem;
@@ -113,12 +144,20 @@
         color: var(--hoodie);
         margin: 0 0 0.9rem;
       }
-      h1 {
-        font-size: clamp(2.1rem, 6vw, 3.1rem);
-        line-height: 1.08;
+      h1, article.post h2.post-title {
+        font-size: clamp(2.1rem, 6vw, 3.15rem);
+        line-height: 1.06;
         font-weight: 600;
         letter-spacing: -0.015em;
-        margin: 0 0 1.1rem;
+        margin: 0 0 1rem;
+      }
+      .dek {
+        font-size: 1.28rem;
+        line-height: 1.5;
+        font-weight: 500;
+        color: var(--ink-soft);
+        margin: 0 0 1.4rem;
+        max-width: 38rem;
       }
       .byline {
         display: flex;
@@ -170,6 +209,17 @@
         text-align: center;
       }
 
+      .duo {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin: 0 0 2rem;
+      }
+      .duo figure.story { margin: 0; }
+      @media (max-width: 30rem) {
+        .duo { grid-template-columns: 1fr; }
+      }
+
       figure.donate-qr { margin: 0 0 2rem; text-align: center; }
       figure.donate-qr img {
         display: block;
@@ -187,48 +237,36 @@
         color: var(--ink);
       }
 
-      /* ---------- Post index ---------- */
-      .post-index {
-        border-bottom: 1px solid var(--line);
-        padding: 1.1rem 0 1.2rem;
-      }
-      .post-index .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.4rem; }
-      .post-index h2 {
-        font-family: "Archivo", system-ui, sans-serif;
-        font-size: 0.8rem;
-        font-weight: 700;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: var(--ink-faint);
-        margin: 0;
-      }
-      .post-index ol {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.35rem 1.4rem;
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        font-family: "Archivo", system-ui, sans-serif;
-        font-size: 0.95rem;
-        font-weight: 600;
-      }
-      .post-index a { color: var(--ink); text-decoration: none; }
-      .post-index a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-      .post-index .idx-date { color: var(--ink-faint); font-weight: 500; font-size: 0.85rem; margin-left: 0.35rem; }
-
-      article.post { border-top: 1px solid var(--line); margin-top: 1rem; }
-      article.post h2.post-title {
-        font-size: clamp(2.1rem, 6vw, 3.1rem);
-        line-height: 1.08;
-        font-weight: 600;
-        letter-spacing: -0.015em;
-        margin: 0 0 1.1rem;
-      }
-
       .body p { margin: 0 0 1.45rem; font-size: 1.16rem; line-height: 1.72; }
       .body p.lede { font-size: 1.3rem; line-height: 1.55; font-weight: 500; }
       .body a { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .body h3 {
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 1.32rem;
+        font-weight: 800;
+        line-height: 1.25;
+        letter-spacing: -0.01em;
+        margin: 2.4rem 0 1rem;
+      }
+      .pullquote {
+        font-size: clamp(1.7rem, 4.5vw, 2.3rem);
+        line-height: 1.2;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        margin: 2.5rem 0;
+        padding-left: 1.1rem;
+        border-left: 4px solid var(--hoodie);
+      }
+      .pullquote span {
+        display: block;
+        margin-top: 0.6rem;
+        font-family: "Archivo", system-ui, sans-serif;
+        font-size: 0.85rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink-faint);
+      }
       .signoff {
         font-size: 1.16rem;
         margin-top: 2rem;
@@ -271,7 +309,7 @@
       <div class="wrap">
         <div>
           <a class="site-name" href="index.html">Lukas Santosuosso</a>
-          <p class="site-tag">Running, trails, and the people you meet along the way.</p>
+          <p class="site-tag">I run. I climb things. If there's a trail, a ruin, or a wave — I'm in.</p>
         </div>
         <span class="site-note">3 Posts</span>
       </div>
@@ -281,17 +319,18 @@
       <div class="wrap">
         <h2>Posts</h2>
         <ol>
-          <li><a href="#the-day-i-met-ryan-trahan">The Day I Met Ryan Trahan</a><span class="idx-date">Dec 10, 2026</span></li>
-          <li><a href="#i-was-born-for-this">I Was Born for This</a><span class="idx-date">December 2026</span></li>
-          <li><a href="#el-salvador">El Salvador</a><span class="idx-date">December 2026</span></li>
+          <li><a href="#i-met-ryan-trahan">I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</a><span class="idx-date">Dec 10, 2026</span></li>
+          <li><a href="#we-climbed-one-volcano">We Climbed One Volcano and Watched Another Erupt All Night</a><span class="idx-date">December 2026</span></li>
+          <li><a href="#el-salvador">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</a><span class="idx-date">December 2026</span></li>
         </ol>
       </div>
     </nav>
 
     <main class="wrap">
-      <article id="the-day-i-met-ryan-trahan">
+      <article id="i-met-ryan-trahan">
         <p class="post-label">Featured post</p>
-        <h1>The Day I Met Ryan Trahan</h1>
+        <h1>I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</h1>
+        <p class="dek">Years before the volcano, I was a kid in an orange hoodie standing next to a guy in the middle of a challenge. No studio. No setup. Just a brick wall, a plastic basket, and a lesson I didn't know I was learning.</p>
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
@@ -300,76 +339,107 @@
 
         <figure class="hero">
           <img src="assets/lukas-ryan-trahan.jpg" width="1180" height="1572" alt="A young Lukas Santosuosso in an orange hoodie standing with YouTuber Ryan Trahan outside a brick storefront. Trahan, in a white t-shirt and black face mask, holds a shopping basket and a dollar bill." />
-          <figcaption>Lukas Santosuosso (left) with Ryan Trahan (right), outside a storefront during the mask era — Trahan mid-challenge, basket in hand.</figcaption>
+          <figcaption>Me (left) with Ryan Trahan (right), outside a storefront during the mask era — Trahan mid-challenge, basket in hand, dollar in the other.</figcaption>
         </figure>
 
         <div class="body">
-          <p class="lede">Before the volcano, before the Army, there was this.</p>
+          <p class="lede">Before the volcano, before the Army, there was this photo. It's the whole reason this blog exists.</p>
 
-          <p>I'm the kid in the orange hoodie. Standing next to me — taller, curly hair, black mask, holding a shopping basket and a dollar bill — is Ryan Trahan.</p>
+          <p>I'm the kid in the orange hoodie. Next to me — taller, curly hair, black mask, holding a shopping basket and a dollar bill — is Ryan Trahan.</p>
 
-          <p>If you don't know the name, Ryan Trahan is one of the biggest creators on YouTube. He's a Texas guy like me, and he started the same way I think about things: as a runner. He ran cross country in high school in Texas, ran at Texas A&amp;M, and started his channel making running videos back in 2013. The running came first. The audience came later.</p>
+          <p>If you don't know the name: Ryan Trahan is one of the biggest creators on YouTube. He's a Texas guy like me, and he started the way I think about everything — as a runner. He ran cross country in high school in Texas, ran at Texas A&amp;M, and started his channel making running videos back in 2013.</p>
 
-          <p>Then he turned that into something nobody had really done before. His "penny series" started with a single penny and a simple idea — trade up, work for it, figure it out as you go — and it grew into a 30-day trip across America in June 2022 to deliver a penny to MrBeast, raising $1.38 million for Feeding America along the way. That's the part that stuck with me. It wasn't just a stunt. He took something small, worked it every single day, and turned it into help for a lot of people.</p>
+          <p>Notice the order. The running came first. The audience came later. That's not a detail. That's the whole formula.</p>
 
-          <p>That's why this photo matters to me, and why it's the first post on this blog.</p>
+          <h3>Start with a penny. End with $1.38 million.</h3>
 
-          <p>Look at what's actually in the picture. No studio. No setup. A brick wall, a shop window, a plastic basket, and a kid who got to meet someone he watched — in person, in the middle of Ryan doing the work, not after it was edited and posted. Meeting him that day made the whole thing feel real and reachable. The people you watch aren't in another world. They're out on the sidewalk doing it, one small trade at a time.</p>
+          <p>His "penny series" started with exactly one penny and a dumb-simple idea: trade up, work for it, figure it out as you go. No investors. No shortcuts. One small thing, worked every single day.</p>
 
-          <p>A few years later, that idea showed up in my own life in a way I didn't expect.</p>
+          <p>It grew into a 30-day trip across America in June 2022 to deliver that penny to MrBeast — raising $1.38 million for Feeding America along the way.</p>
 
-          <p>In December 2026, hiking Volcán Acatenango in Guatemala, I met Dennis Yu on the trail. His shoes were too big for the climb, so I gave him mine — my Nike Invincible 3s, with about 500 miles already on them — and he wore them for nearly the whole hike, including the night hike to Fuego. I didn't think of it as a big deal. It was just the obvious thing to do for someone next to you on the trail. Dennis never forgot it, and that one small thing turned into a friendship, a trip through El Salvador with my brother Nikolas, and this website.</p>
+          <p>Read that again. A penny. Most people step over pennies. He picked one up and turned it into food for a lot of people. That's 80/20 in real life: the tiny input nobody respects, compounded daily, beats the big dramatic gesture almost every time.</p>
+
+          <p>That's why this photo leads this blog. Look at what's actually in it. A brick wall. A shop window. A plastic basket. And a kid meeting someone he watched — in person, mid-work, not after the edit made it look easy. The people you watch are not in another world. They're on a sidewalk, doing it one small trade at a time.</p>
+
+          <h3>Then it happened to me.</h3>
+
+          <p>A few years later, December 2026, I'm hiking Volcán Acatenango in Guatemala, and I meet Dennis Yu on the trail. An hour in, we're already solving problems together. That's what a trail does — it skips the small talk and goes straight to the only questions that matter: Are you solid? Do you keep moving when it's steep? Do you help the person next to you without being asked?</p>
+
+          <p>We were. All three of us — me, my brother Nikolas, and Dennis. Somewhere in there my spare shoes ended up on Dennis's feet — one of about ten problems we fixed for each other that week, and honestly not the biggest one. The mountain was the test. Teamwork was the answer, every single time.</p>
 
           <figure class="story">
             <img src="assets/lukas-hiking-portrait.jpg" width="1320" height="990" loading="lazy" alt="Lukas Santosuosso on the Acatenango trail in a red Georgia tank top, trekking poles in hand, giving two thumbs up." />
-            <figcaption>Me on the Acatenango trail, December 6, 2026.</figcaption>
+            <figcaption>Me on the Acatenango trail, December 6, 2026. Still smiling. The mountain hadn't gotten serious yet.</figcaption>
           </figure>
 
           <figure class="story">
-            <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso from behind on the Acatenango trail, arms wide, with one of Dennis Yu's running shoes hanging from his pack." />
-            <figcaption>About 70 minutes into the hike, I was already carrying Dennis's shoes on my pack.</figcaption>
+            <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso from behind on the Acatenango trail, arms wide, trekking poles in both hands, looking out over the pines." />
+            <figcaption>About 70 minutes in — arms out, pack loaded, dust everywhere. This is right around where the hike stopped being a hike and started being a team.</figcaption>
           </figure>
 
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/lukas-trail-group-horses.jpg" width="1400" height="1867" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu at right at a rest stop high on the Acatenango trail, above the clouds, with pack horses coming up the trail behind them." />
+              <figcaption>A rest stop above the clouds — me at left, Dennis at right, pack horses working their way up behind us.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu at right on volcanic scree high on Acatenango, above a sea of clouds." />
+              <figcaption>Higher up, same story: me at left, Dennis at right, standing on volcanic rock above the clouds.</figcaption>
+            </figure>
+          </div>
+
+          <p>That week turned three people who'd just met into a team — and a team into a friendship, a trip through El Salvador with my brother Nikolas, and this website.</p>
+
+          <p>Small thing. Worked every day. Turned into help for people. Sound familiar?</p>
+
           <figure class="story">
-            <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside a tent at Acatenango basecamp: Lukas Santosuosso on his phone at left, his brother Nikolas at right, and the black Nike Invincible shoes Lukas lent Dennis Yu on the ground between them." />
-            <figcaption>Basecamp, first night — me and Nick in the tent, with the black Invincibles on the ground between us.</figcaption>
+            <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside the shelter at Acatenango basecamp: gear spread across the floor in the foreground while Nikolas Santosuosso rests on a mat in the back, looking at his phone." />
+            <figcaption>Basecamp, first night. Nick is in the back on his phone — everyone conserving energy while Fuego put on its show outside.</figcaption>
           </figure>
 
           <figure class="story">
             <img src="assets/lukas-sunset-portrait.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him, making a peace sign." />
-            <figcaption>Golden hour above the clouds, that same evening.</figcaption>
+            <figcaption>Golden hour above the clouds, that same evening. Some views you don't have to exaggerate.</figcaption>
           </figure>
 
-          <figure class="story">
-            <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso, Dennis Yu, and Nikolas Santosuosso hiking on volcanic scree high on Acatenango, above a sea of clouds." />
-            <figcaption>On the trail above the clouds with Dennis and Nick.</figcaption>
-          </figure>
+          <h3>Now the help has a name: Isabella.</h3>
 
-          <p>Small thing, worked every day, turned into help for people. Sound familiar?</p>
+          <p>My older sister, Isabella, is facing surgery and recovery for two tumors, and our family is raising money for her care. No fluff here — that's the situation, and it matters more than every mountain on this page combined.</p>
 
-          <figure class="story">
-            <img src="assets/lukas-lasantorchas-lunch.jpg" width="1600" height="1200" loading="lazy" alt="A long lunch table at Las Antorchas in Antigua loaded with tomahawk steak boards, fries, and salsas, with Dennis Yu, Lukas Santosuosso, and Nikolas Santosuosso among their hiking group." />
-            <figcaption>Lunch at Las Antorchas in Antigua the next day — the tomahawk boards were as big as the table.</figcaption>
-          </figure>
-
-          <p>Right now that help has a name. My older sister, Isabella, is facing surgery and recovery for two tumors, and our family is raising money for her care. You can read her story and support her here: <a href="https://dennisyu.com/isabella/">Isabella's page</a>.</p>
+          <p>Read her story and support her here: <a href="https://dennisyu.com/isabella/">Isabella's page</a>. If you give, it goes through the QR code below — that's the one route, and it's my brother Nick's.</p>
 
           <figure class="donate-qr">
             <img src="assets/isabella-donation-qr.jpg" width="600" height="600" alt="PayPal QR code for donating to Isabella Santosuosso's care." />
             <figcaption>Scan to give.</figcaption>
           </figure>
 
-          <p>And later this month, I ship out for Army basic training. I'll be away from this blog for a while. But this is where my story will live — the running, the hiking, the people I meet, and the family I'm doing it for.</p>
+          <p>The trip didn't end at the volcano, by the way. It got better — and weirder — from there.</p>
 
-          <p>It started, in a way, on a sidewalk outside a shop, in an orange hoodie, next to a guy holding a basket and a dollar.</p>
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/lukas-lasantorchas-lunch.jpg" width="1600" height="1200" loading="lazy" alt="A long lunch table at Las Antorchas in Antigua loaded with tomahawk steak boards, fries, and salsas. Dennis Yu sits at front right and Lukas Santosuosso is at the table with their hiking group." />
+              <figcaption>The next day: tomahawk lunch at Las Antorchas in Antigua. Dennis is front right. The steak boards were not a metaphor.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/lukas-icecream-group.jpg" width="1400" height="1867" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu in a blue polo shirt holding ice-cream cups with their hiking group inside an ice-cream shop in Antigua." />
+              <figcaption>Ice cream in Antigua — me at left, Dennis in the blue polo, and our hiking group. Post-volcano recovery, part two.</figcaption>
+            </figure>
+          </div>
+
+          <p>Later this month, I ship out for Army basic training. I'll be away from this blog for a while. But this is where my story lives now — the running, the hiking, the people I meet, and the family I'm doing it for.</p>
+
+          <p>It started on a sidewalk, in an orange hoodie, next to a guy holding a basket and a dollar.</p>
+
+          <p>Start small. Work it daily. Help people. It scales further than you think.</p>
 
           <p class="signoff">— Lukas</p>
         </div>
       </article>
 
-      <article class="post" id="i-was-born-for-this">
+      <article class="post" id="we-climbed-one-volcano">
         <p class="post-label">Post No. 2</p>
-        <h2 class="post-title">I Was Born for This</h2>
+        <h2 class="post-title">We Climbed One Volcano and Watched Another Erupt All Night</h2>
+        <p class="dek">December 6, Acatenango, Guatemala. Three guys, one steep trail, and a neighbor volcano that refused to sleep. This is the day a hiking group became a team.</p>
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
@@ -377,25 +447,42 @@
         </div>
 
         <div class="body">
-          <p>On December 6, my brother Nick and I started up Acatenango, the volcano in Guatemala we'd both been wanting to climb. Dennis Yu was hiking with our group. The trail is steep and dusty and it doesn't waste any time — about an hour in, everybody's real personality shows up, including your own.</p>
+          <p class="lede">Here's what nobody tells you about hard hikes: the mountain isn't the test. The people are.</p>
+
+          <p>On December 6, my brother Nick and I started up Acatenango, the volcano in Guatemala we'd both been wanting to climb. Dennis Yu was hiking with our group. The trail is steep and dusty and it doesn't waste time — about an hour in, everybody's real personality shows up. Including your own.</p>
 
           <figure class="story">
             <img src="assets/lukas-hiking-portrait.jpg" width="1320" height="990" loading="lazy" alt="Lukas Santosuosso on the Acatenango trail in a red Georgia tank top, trekking poles in hand, giving two thumbs up." />
-            <figcaption>Me on the trail, early on, before the mountain got serious.</figcaption>
+            <figcaption>Me, early on. Two thumbs up, zero idea what the next 24 hours had planned.</figcaption>
           </figure>
 
-          <p>Partway up, Dennis's shoes started hurting him. Not a little — the kind of hurting that can end a hike. I had a spare pair with me, my black Nike Invincible 3s, so I gave them to him. Small thing. I had the spare pair, he needed them, that was the whole math. His shoes went on my pack and we kept climbing. There's a photo of me carrying them with my arms out wide like I'm showing off. I'm not, really. The shoes were light. It was everything else that was heavy.</p>
+          <h3>Hour one tells you everything.</h3>
+
+          <p>Problems show up early on a mountain. Gear fails. Feet hurt. Pace falls apart. You have two options: complain about it, or solve it and keep moving.</p>
+
+          <p>We solved things. All day. Gear got shared, loads got redistributed, nobody got left behind — and yes, somewhere in there my spare pair of shoes ended up on Dennis's feet, because his weren't going to make the climb and mine fit. That's the whole story. It took four seconds. Then we kept climbing.</p>
 
           <figure class="story">
-            <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso from behind on the Acatenango trail, arms wide, with one of Dennis Yu's running shoes hanging from his pack." />
-            <figcaption>Dennis's shoes riding on my pack. His feet were in my Invincibles.</figcaption>
+            <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso from behind on the Acatenango trail, arms wide, trekking poles in both hands, looking out over the pines." />
+            <figcaption>Arms out on the trail. When the plan is just "keep going up," morale is a strategy.</figcaption>
           </figure>
 
-          <p>We made basecamp that evening and settled into the tent. Across the valley, Fuego — the volcano right next to Acatenango — was erupting. Not once or twice. All night. You'd hear the rumble, feel it a little in the ground, and then watch the top of it light up and spill lava down the side. It's hard to explain to anyone who wasn't there. The sky is completely dark, the air is cold, and a mountain is on fire in front of you like it's nothing.</p>
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/lukas-trail-group-horses.jpg" width="1400" height="1867" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu at right at a rest stop high on the Acatenango trail, above the clouds, with pack horses coming up the trail behind them." />
+              <figcaption>A rest stop above the clouds — me at left, Dennis at right. Even the pack horses behind us were working as a team.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu at right on volcanic scree high on Acatenango, above a sea of clouds." />
+              <figcaption>Higher. Hotter. Dustier. Still grinning — me at left, Dennis at right, above a sea of clouds.</figcaption>
+            </figure>
+          </div>
+
+          <p>That's the part people get wrong about trips like this. They think the win is the summit. The win is finding out, fast, who you can rely on when things get uncomfortable. By basecamp, I knew.</p>
 
           <figure class="story">
-            <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside a tent at Acatenango basecamp: Lukas Santosuosso on his phone at left, his brother Nikolas at right, and the black Nike Invincible shoes Lukas lent Dennis Yu on the ground between them." />
-            <figcaption>Basecamp, first night. Nick and me in the tent, trying to rest while Fuego put on its show outside.</figcaption>
+            <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside the shelter at Acatenango basecamp: gear spread across the floor in the foreground while Nikolas Santosuosso rests on a mat in the back, looking at his phone." />
+            <figcaption>Basecamp, first night. Nick in the back, recharging. Outside, the main event was just getting started.</figcaption>
           </figure>
 
           <figure class="story">
@@ -403,16 +490,38 @@
             <figcaption>Golden hour above the clouds. This is the part of the climb I'll remember when I'm old.</figcaption>
           </figure>
 
-          <p>Then came the 4 AM summit push. Headlamps on, in the dark, climbing the last stretch in loose volcanic rock where every step slides back a little. Nobody talks much at that hour. You just breathe and move. Fuego was still going off across the valley the whole way up, like it was cheering us on — or laughing at us. Either way, it kept us company.</p>
+          <h3>Fuego doesn't do "occasionally."</h3>
+
+          <p>Across the valley sits Fuego — the volcano right next to Acatenango — and that night it erupted. Not once. Not twice. All night. You'd hear the rumble, feel it a little in the ground, then watch the top of it light up and spill lava down the side.</p>
+
+          <p>It's hard to explain to anyone who wasn't there. The sky is completely dark, the air is freezing, and a mountain is on fire in front of you like it's nothing. You don't sleep through that. You watch it — and you look out for each other while you do, because at 4 AM we were going up again.</p>
+
+          <figure class="story">
+            <img src="assets/lukas-fuego-glow-night.jpg" width="1320" height="2347" loading="lazy" alt="Lukas Santosuosso at left and his brother Nikolas in a purple balaclava and headlamp at right, at night on Acatenango, with Volcán Fuego glowing red behind them." />
+            <figcaption>Me and Nick that night, Fuego glowing red over our shoulders. Photos don't do the sound justice — it rumbled like weather.</figcaption>
+          </figure>
 
           <figure class="story">
             <img src="assets/lukas-fuego-night.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso in front and his brother Nikolas behind him in a purple balaclava and headlamp, at night on Acatenango, with Volcán Fuego erupting and lava flowing in the dark behind them." />
-            <figcaption>Me and Nick watching Fuego erupt in the night. It never really stopped.</figcaption>
+            <figcaption>Me in front, Nick behind me in the purple balaclava — lava running down Fuego in the dark. It never really stopped.</figcaption>
           </figure>
 
-          <p>Somewhere on that mountain, a camera got pointed at me and I said, "I was born for this." I didn't plan it. It just came out, and it was true. Cold, dark, tired, a volcano going off in front of me — I wasn't wishing I was anywhere else. Some people are built for couches. I think I might be built for this.</p>
+          <h3>4 AM: the part nobody can do for you.</h3>
 
-          <p>Funny that the whole thing — the hike, the friendship, everything that came after — turned on a pair of shoes. Dennis has worn my Invincibles a lot more since that day, and I don't mind at all. That's what the spare pair was for.</p>
+          <p>Then came the summit push. Headlamps on, in the dark, climbing the last stretch in loose volcanic rock where every step slides back a little. Nobody talks much at that hour. You just breathe and move. Fuego was still going off across the valley the whole way up — cheering us on or laughing at us. Either way, it kept us company.</p>
+
+          <p>Somewhere on that mountain, a camera got pointed at me and I said it without planning it:</p>
+
+          <blockquote class="pullquote">"I was born for this."<span>Me, somewhere above the clouds, half frozen</span></blockquote>
+
+          <p>It was true. Cold, dark, tired, a volcano erupting in front of me — I wasn't wishing I was anywhere else. Some people are built for couches. I think I might be built for this.</p>
+
+          <figure class="story">
+            <img src="assets/lukas-sunrise-summit.jpg" width="1320" height="1760" loading="lazy" alt="Lukas Santosuosso in a hooded jacket at sunrise near the top of Acatenango, a volcano cone rising above the clouds behind him." />
+            <figcaption>Sunrise, December 7. That's what the 4 AM alarm was for.</figcaption>
+          </figure>
+
+          <p>Here's the 80/20 of the whole climb, if you want it: 20 percent fitness, 80 percent the people next to you and whether you solve problems or collect them. We collected zero. And the week was just getting started.</p>
 
           <p class="signoff">— Lukas</p>
         </div>
@@ -420,7 +529,8 @@
 
       <article class="post" id="el-salvador">
         <p class="post-label">Post No. 3</p>
-        <h2 class="post-title">El Salvador</h2>
+        <h2 class="post-title">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</h2>
+        <p class="dek">Most hiking friendships end at the bottom of the mountain. Ours kept going — Antigua, a second volcano, a crater lake, ancient ruins, a hot waterfall, and an ocean that won more rounds than I did.</p>
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
@@ -428,29 +538,97 @@
         </div>
 
         <div class="body">
-          <p>After the volcano, the three of us could have gone our separate ways. That's what usually happens with people you hike with — you say goodbye at the bottom and that's the end of it. Instead, me, Nick, and Dennis kept going. We'd already been through the hardest day of the trip together. Everything after that felt easy, and honestly, none of us were ready to be done.</p>
+          <p class="lede">After the volcano, the three of us could have gone our separate ways. That's what usually happens. Instead, we kept going.</p>
 
-          <p>First there was Antigua. We sat down at Las Antorchas for a tomahawk lunch — big steaks, the kind of meal you earn. After two days of trail food and a 4 AM summit push, that lunch tasted like a reward. We took our time with it. Nobody was in a hurry to be anywhere, which was a new feeling after the mountain's schedule.</p>
+          <p>We'd already survived the hardest day of the trip together. Everything after that felt easy — and honestly, none of us were ready to be done. So we did what any good team does after a win: we ate, we drove, we explored, and we figured out each new day as it came.</p>
 
-          <figure class="story">
-            <img src="assets/lukas-lasantorchas-lunch.jpg" width="1600" height="1200" loading="lazy" alt="A long lunch table at Las Antorchas in Antigua loaded with tomahawk steak boards, fries, and salsas, with Dennis Yu, Lukas Santosuosso, and Nikolas Santosuosso among their hiking group." />
-            <figcaption>Lunch at Las Antorchas in Antigua. We earned every bite of those tomahawks.</figcaption>
-          </figure>
+          <h3>First: eat like you mean it.</h3>
 
-          <p>Then we crossed into El Salvador. We walked the ruins at Tazumal and Casa Blanca — old stone structures standing out in the open, quiet, with hardly anyone around. It's a strange and good feeling to stand somewhere that old. People built those places a very long time ago, and there we were, three guys from a volcano trip, walking around them like it was a normal Tuesday.</p>
-
-          <p>We swam at the Malacatiupán hot waterfall, and that one I keep telling people about. It's a waterfall, but the water is hot — you swim in it like a natural hot tub with a falls pouring into it. After days of hiking, ruins, and long drives, getting into that warm water was exactly what my legs needed. If you ever go to El Salvador, put it on your list.</p>
+          <p>Antigua. Las Antorchas. A tomahawk lunch — big steaks on big boards, the kind of meal you earn. After two days of trail food and a 4 AM summit push, that lunch tasted like a trophy. We took our time. Nobody was in a hurry, which was a brand-new feeling after the mountain's schedule.</p>
 
           <figure class="story">
-            <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Lukas Santosuosso, Dennis Yu, and Nikolas Santosuosso hiking on volcanic scree high on Acatenango, above a sea of clouds." />
-            <figcaption>Me, Nick, and Dennis. Six days of this and I wouldn't trade any of it.</figcaption>
+            <img src="assets/lukas-lasantorchas-lunch.jpg" width="1600" height="1200" loading="lazy" alt="A long lunch table at Las Antorchas in Antigua loaded with tomahawk steak boards, fries, and salsas. Dennis Yu sits at front right and Lukas Santosuosso is at the table with their hiking group." />
+            <figcaption>Las Antorchas, Antigua. Dennis is front right. The title of this post is not exaggerating about the steak boards.</figcaption>
           </figure>
 
-          <p>On our last morning, in El Tunco, we took a surf lesson. I won't claim I'm good at it — the ocean won more rounds than I did — but I got up, and that's what counts. There's no better way to end a trip than salt water and falling down laughing.</p>
+          <figure class="story">
+            <img src="assets/lukas-icecream-group.jpg" width="1400" height="1867" loading="lazy" alt="Lukas Santosuosso at left and Dennis Yu in a blue polo shirt holding ice-cream cups with their hiking group inside an ice-cream shop in Antigua." />
+            <figcaption>Ice cream with the group in Antigua — me at left, Dennis in the blue polo. Recovery is a team sport too.</figcaption>
+          </figure>
 
-          <p>Here's the part that makes this trip mean more to me than a vacation. Around December 27, I ship out to Army basic training. This was my last big adventure before that — my last stretch of days with no schedule but the road, spent with my brother and a friend who started the week as a stranger in our hiking group and ended it as family. I don't know exactly what basic training will be like. I know it'll be hard, and I know I'm going into it with a full tank: a volcano climbed, a waterfall swum in, an ocean attempted.</p>
+          <h3>December 9: apparently one volcano wasn't enough.</h3>
 
-          <p>If you want to read about my sister Isabella, Nick wrote about her on his page — it matters to our whole family, and it's worth your time.</p>
+          <p>Cross into El Salvador and the adventures just changed shape. On December 9, the three of us were standing on a crater rim, looking down at a green crater lake steaming below us. Different country. Same team. Same answer to "should we climb it?" — obviously yes.</p>
+
+          <figure class="story">
+            <img src="assets/trio-crater-rim.jpg" width="1320" height="1760" loading="lazy" alt="Dennis Yu at left, Lukas Santosuosso in the middle, and Nikolas Santosuosso at right standing on a crater rim in El Salvador, with a green crater lake below them." />
+            <figcaption>On the crater rim, December 9 — Dennis at left, me in the middle, Nick at right. The lake down there is really that green.</figcaption>
+          </figure>
+
+          <p>Then it was back in the car, windows down, figuring out the day as it came — which is how most of this trip worked. Somebody spots something interesting, we stop, we check it out. That's not a detour. On a trip like this, that IS the itinerary.</p>
+
+          <figure class="story">
+            <img src="assets/lukas-car-coffee.jpg" width="1320" height="1760" loading="lazy" alt="Lukas Santosuosso in the back seat of a car, holding up a branch covered in ripe red coffee cherries." />
+            <figcaption>Road life, December 9: me in the back seat with a branch of ripe coffee cherries. El Salvador grows the good stuff.</figcaption>
+          </figure>
+
+          <p>That day ended at Lake Coatepeque — a huge lake inside an old volcanic caldera — with a long swim and nowhere else to be.</p>
+
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/trio-lake-coatepeque.jpg" width="1320" height="990" loading="lazy" alt="Dennis Yu at left, Nikolas Santosuosso in the middle, and Lukas Santosuosso at right standing on a deck above Lake Coatepeque in El Salvador." />
+              <figcaption>Above Lake Coatepeque, December 9 — Dennis at left, Nick in the middle, me at right.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/coatepeque-prune-hands.jpg" width="1320" height="1760" loading="lazy" alt="Four wrinkled, waterlogged hands held out over green turf after a long swim in Lake Coatepeque." />
+              <figcaption>Four hands after the swim. Prune level: professional. Zero regrets.</figcaption>
+            </figure>
+          </div>
+
+          <h3>December 10: ruins day.</h3>
+
+          <p>We walked the ruins at Tazumal and Casa Blanca — old stone structures standing out in the open, quiet, with hardly anyone around. It's a strange and good feeling to stand somewhere that old. People built those places a very long time ago, and there we were, three guys from a volcano trip, walking around them like it was a normal Tuesday.</p>
+
+          <p>By the ruins, the souvenir stalls got us. Replica clay masks on every wall, jade carvings, obsidian — and yes, we tried the masks on. When a mask makes you look like an ancient king and a skeleton at the same time, you try it on. Those are the rules.</p>
+
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/tazumal-masks-wall.jpg" width="1320" height="1760" loading="lazy" alt="A wall of replica clay Maya masks and painted plates at a souvenir stall by the Tazumal ruins in Chalchuapa, El Salvador." />
+              <figcaption>The mask wall at the stalls by the Tazumal ruins, Chalchuapa. Every single one of these faces has seen things.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/tazumal-jade-table.jpg" width="1320" height="1760" loading="lazy" alt="A market table covered with jade carvings, stone figures, and souvenir knives at the stalls by the Tazumal ruins." />
+              <figcaption>Jade carvings and souvenir knives on the stall table. The knives fly home in checked bags — some problems you solve in advance.</figcaption>
+            </figure>
+          </div>
+
+          <div class="duo">
+            <figure class="story">
+              <img src="assets/tazumal-market-holding-mask.jpg" width="1320" height="1760" loading="lazy" alt="Lukas Santosuosso holding a replica clay mask in both hands at a souvenir stall by the Tazumal ruins, looking it over." />
+              <figcaption>Me, inspecting a replica mask like a professional. Verdict: extremely haunted, in a good way.</figcaption>
+            </figure>
+            <figure class="story">
+              <img src="assets/tazumal-market-mask.jpg" width="1320" height="1760" loading="lazy" alt="A person at a souvenir stall by the Tazumal ruins holding a replica clay skull mask up over their face, an Olympus camera hanging from their neck." />
+              <figcaption>Trying on the skull mask at the stalls. The camera around the neck really completes the ancient look.</figcaption>
+            </figure>
+          </div>
+
+          <h3>Then: the hot waterfall.</h3>
+
+          <p>We swam at the Malacatiupán hot waterfall, and that one I keep telling people about. It's a waterfall, but the water is hot — you swim in it like a natural hot tub with falls pouring into it. After days of hiking, driving, and ruins, getting into that warm water was exactly what our legs needed. Yes, people jump in from the top. Yes, we were those people. If you ever go to El Salvador, put it on your list.</p>
+
+          <figure class="story">
+            <img src="assets/waterfall-malacatiupan.jpg" width="1320" height="1760" loading="lazy" alt="The twin falls of Malacatiupán pouring into a wide pool in El Salvador, with a lone figure standing on the rim at the top." />
+            <figcaption>Malacatiupán, December 10 — twin falls, one warm pool, and a tiny figure up on the rim deciding whether to jump. (Jump.)</figcaption>
+          </figure>
+
+          <h3>Last morning: the ocean gets a vote.</h3>
+
+          <p>In El Tunco, we took a surf lesson. I won't claim I'm good at it — the ocean won more rounds than I did — but I got up, and that's what counts. There's no better way to end a trip than salt water and falling down laughing.</p>
+
+          <p>Here's the part that makes this trip mean more to me than a vacation. Around December 27, I ship out to Army basic training. This was my last big adventure before that — my last stretch of days with no schedule but the road, spent with my brother and a friend who started the week as a stranger in our hiking group and ended it as family. I don't know exactly what basic training will be like. I know it'll be hard. And I know I'm going into it with a full tank: two volcanoes, a crater lake, ancient ruins, a hot waterfall, and an ocean attempted.</p>
+
+          <p>If you want to read about my sister Isabella, Nick wrote about her on <a href="https://nicksantosuosso.com/">his page</a> — it matters to our whole family, and it's worth your time.</p>
 
           <p>When I'm back from training, there will be more mountains. That's a promise I'm making to myself as much as to anyone reading this.</p>
 
@@ -460,7 +638,7 @@
 
       <aside class="about">
         <h2>About this blog</h2>
-        <p>Lukas's full site is still being built, and more stories will land here over time: the running, the hiking, the people he meets, and the family he's doing it for.</p>
+        <p>Lukas's full site is still being built, and more stories will land here over time: the running, the climbing, the road trips, the people he meets, and the family he's doing it for.</p>
       </aside>
     </main>
 
