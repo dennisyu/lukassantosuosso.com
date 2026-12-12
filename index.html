@@ -91,6 +91,10 @@
         max-width: 30rem;
       }
       .site-note {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        text-underline-offset: 0.18em;
         font-family: "Archivo", system-ui, sans-serif;
         font-size: 0.78rem;
         font-weight: 600;
@@ -101,6 +105,9 @@
         padding: 0.4rem 0.8rem;
         white-space: nowrap;
       }
+
+      .family-code { display: block; max-width: 15rem; margin: 0 auto; }
+      .family-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 0.18em; }
 
       /* ---------- Post index ---------- */
       .post-index {
@@ -311,7 +318,7 @@
           <a class="site-name" href="index.html">Lukas Santosuosso</a>
           <p class="site-tag">I run. I climb things. If there's a trail, a ruin, or a wave — I'm in.</p>
         </div>
-        <span class="site-note">3 Posts</span>
+        <a class="site-note" href="/isabella/">For my sister Isabella</a>
       </div>
     </header>
 
@@ -409,8 +416,8 @@
           <p>Read her story and support her here: <a href="https://dennisyu.com/isabella/">Isabella's page</a>. If you give, it goes through the QR code below — that's the one route, and it's my brother Nick's.</p>
 
           <figure class="donate-qr">
-            <img src="assets/isabella-donation-qr.jpg" width="600" height="600" alt="PayPal QR code for donating to Isabella Santosuosso's care." />
-            <figcaption>Scan to give.</figcaption>
+            <a class="family-code" href="/isabella/#personal-gift" aria-label="Open the giving options for my sister Isabella"><img src="assets/isabella-donation-qr.jpg" width="600" height="600" alt="PayPal QR code for donating to Isabella Santosuosso's care." /></a>
+            <figcaption><a class="family-link" href="/isabella/#personal-gift">Scan or tap to help Isabella</a><br />Look for my brother Nick’s name in PayPal.</figcaption>
           </figure>
 
           <p>The trip didn't end at the volcano, by the way. It got better — and weirder — from there.</p>
