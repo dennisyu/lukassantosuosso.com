@@ -16,13 +16,13 @@
     <meta property="og:type" content="article" />
     <meta property="og:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
     <meta property="og:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
-    <meta property="og:image" content="assets/lukas-ryan-trahan.jpg" />
-    <meta property="og:image:alt" content="A young Lukas Santosuosso in an orange hoodie standing with YouTuber Ryan Trahan outside a brick storefront." />
+    <meta property="og:image" content="assets/lukas-sunset-portrait.jpg" />
+    <meta property="og:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him." />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
     <meta name="twitter:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
-    <meta name="twitter:image" content="assets/lukas-ryan-trahan.jpg" />
-    <meta name="twitter:image:alt" content="A young Lukas Santosuosso in an orange hoodie standing with YouTuber Ryan Trahan outside a brick storefront." />
+    <meta name="twitter:image" content="assets/lukas-sunset-portrait.jpg" />
+    <meta name="twitter:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him." />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <title>Lukas Santosuosso — Blog</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -317,30 +317,113 @@
         gap: 0.35rem 1.25rem;
         justify-content: space-between;
       }
+
+      /* ---------- Hero (IG-style) ---------- */
+      .hero-x { position: relative; min-height: 92svh; display: flex; flex-direction: column; justify-content: space-between; color: #fff; overflow: hidden; background: #171310; }
+      .hero-x .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: heroZoom 24s ease-in-out infinite alternate; }
+      @keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+      @media (prefers-reduced-motion: reduce) { .hero-x .hero-bg { animation: none; } }
+      .hero-x::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,6,4,.38) 0%, rgba(10,6,4,0) 30%, rgba(10,6,4,0) 45%, rgba(10,6,4,.78) 100%); }
+      .hero-x .hero-top, .hero-x .hero-bottom { position: relative; z-index: 1; }
+      .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; max-width: 72rem; margin: 0 auto; width: 100%; }
+      .hero-id { display: flex; align-items: center; gap: .7rem; font-family: "Archivo", system-ui, sans-serif; }
+      .hero-id img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,.85); }
+      .hero-id .h-name { font-weight: 700; font-size: .98rem; line-height: 1.15; }
+      .hero-id .h-loc { font-size: .8rem; opacity: .85; }
+      .hero-pill { font-family: "Archivo", system-ui, sans-serif; font-size: .78rem; font-weight: 700; letter-spacing: .03em; color: #fff; background: rgba(179,64,30,.92); border-radius: 999px; padding: .55rem .95rem; text-decoration: none; white-space: nowrap; display: inline-flex; align-items: center; min-height: 44px; }
+      .hero-bottom { max-width: 72rem; margin: 0 auto; width: 100%; padding: 0 1.25rem 2.2rem; }
+      .hero-name { font-family: "Archivo", system-ui, sans-serif; font-weight: 800; font-size: clamp(2.6rem, 9vw, 5.2rem); line-height: .95; letter-spacing: -.015em; margin: 0; text-transform: uppercase; }
+      .hero-quote { font-style: italic; font-size: clamp(1.15rem, 3.4vw, 1.5rem); margin: .9rem 0 0; max-width: 34rem; }
+      .hero-tag { font-family: "Archivo", system-ui, sans-serif; font-size: .95rem; opacity: .92; margin: .45rem 0 0; }
+      .hero-stats { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; font-family: "Archivo", system-ui, sans-serif; margin: 1.3rem 0 0; }
+      .hero-stats div { line-height: 1.2; }
+      .hero-stats b { display: block; font-size: 1.25rem; font-weight: 800; }
+      .hero-stats span { font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; font-family: "Archivo", system-ui, sans-serif; }
+      .hero-cta a { border-radius: 10px; padding: .7rem 1.15rem; font-weight: 700; font-size: .92rem; text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
+      .hero-cta .cta-main { background: #fff; color: #171310; }
+      .hero-cta .cta-alt { background: rgba(255,255,255,.16); color: #fff; border: 1px solid rgba(255,255,255,.45); }
+
+      /* ---------- Highlights + feed ---------- */
+      .highlights { display: flex; gap: 1rem; overflow-x: auto; padding: 1.2rem 1.25rem .4rem; max-width: 72rem; margin: 0 auto; scrollbar-width: none; }
+      .highlights::-webkit-scrollbar { display: none; }
+      .highlights a { text-decoration: none; color: var(--ink); text-align: center; font-family: "Archivo", system-ui, sans-serif; font-size: .74rem; font-weight: 600; flex: 0 0 auto; width: 74px; }
+      .highlights img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); padding: 2px; background: var(--bg); display: block; margin: 0 auto .35rem; }
+      .feed { max-width: 72rem; margin: 0 auto; padding: 1rem 1.25rem 0; }
+      .feed h2 { font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 .9rem; }
+      .feed-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+      .feed-card { text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg); display: block; }
+      .feed-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+      .feed-card .fc-body { padding: .85rem 1rem 1rem; }
+      .feed-card .fc-title { font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 1rem; line-height: 1.3; }
+      .feed-card .fc-date { color: var(--ink-faint); font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; margin-top: .3rem; }
     </style>
       <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"Blog","name":"Lukas Santosuosso — Blog","url":"https://lukassantosuosso.com/","author":{"@type":"Person","name":"Lukas Santosuosso","url":"https://lukassantosuosso.com/"},"blogPost":[{"@type":"BlogPosting","headline":"I Carried the Camera: The Trip Through My Lens","url":"https://lukassantosuosso.com/#through-my-lens","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"A Crater Rim in the Morning, a Lake by Afternoon","url":"https://lukassantosuosso.com/#coatepeque","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"The Hardest Part of the Trip Was Talking Into a Camera","url":"https://lukassantosuosso.com/#talking-about-isabella","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"I Ship Out on December 27","url":"https://lukassantosuosso.com/#i-ship-out-december-27","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"An AI Planned This Trip — and Then Built This Website","url":"https://lukassantosuosso.com/#the-ai-that-planned-this-trip","datePublished":"2026-12-14"}]}
     </script>
   </head>
   <body>
-    <header class="masthead">
-      <div class="wrap">
-        <div>
-          <a class="site-name" href="index.html">Lukas Santosuosso</a>
-          <p class="site-tag">I run. I climb things. If there's a trail, a ruin, or a wave — I'm in.</p>
+    <header class="hero-x">
+      <img class="hero-bg" src="assets/lukas-sunset-portrait.jpg" alt="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him, making a peace sign." />
+      <div class="hero-top">
+        <div class="hero-id">
+          <img src="assets/lukas-sunset-portrait.jpg" alt="" />
+          <div>
+            <div class="h-name">Lukas Santosuosso</div>
+            <div class="h-loc">Acatenango, Guatemala</div>
+          </div>
         </div>
-        <a class="site-note" href="/isabella/">For my sister Isabella</a>
+        <a class="hero-pill" href="/isabella/">For my sister Isabella</a>
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-name">Lukas<br />Santosuosso</p>
+        <p class="hero-quote">&ldquo;I was born for this.&rdquo;</p>
+        <p class="hero-tag">I run. I climb things. If there's a trail, a ruin, or a wave — I'm in.</p>
+        <div class="hero-stats">
+          <div><b>9</b><span>Posts</span></div>
+          <div><b>2</b><span>Volcanoes</span></div>
+          <div><b>2</b><span>Countries</span></div>
+          <div><b>Dec 27</b><span>Ships out</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="cta-main" href="#feed">Read the stories</a>
+          <a class="cta-alt" href="https://dennisyu.com/lukas-santosuosso/">The shoe story, in full</a>
+        </div>
       </div>
     </header>
 
+    <div class="highlights" aria-label="Highlights">
+      <a href="#we-climbed-one-volcano"><img src="assets/lukas-sunset-portrait.jpg" alt="" />Golden hour</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/lukas-fuego-night.jpg" alt="" />Fuego night</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/lukas-hiking-portrait.jpg" alt="" />The trail</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/lukas-tent-p139.jpg" alt="" />Basecamp</a>
+      <a href="#i-met-ryan-trahan"><img src="assets/lukas-ryan-trahan.jpg" alt="" />Ryan Trahan</a>
+      <a href="#el-salvador"><img src="assets/lukas-lasantorchas-lunch.jpg" alt="" />Antigua</a>
+    </div>
+
+    <section class="feed" id="feed" aria-label="The feed">
+      <h2>The feed</h2>
+      <div class="feed-grid">
+        <a class="feed-card" href="#i-met-ryan-trahan">
+          <img src="assets/lukas-ryan-trahan.jpg" alt="A young Lukas Santosuosso in an orange hoodie standing with Ryan Trahan outside a brick storefront." />
+          <div class="fc-body"><div class="fc-title">I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</div><div class="fc-date">Dec 10, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#we-climbed-one-volcano">
+          <img src="assets/lukas-fuego-night.jpg" alt="Lukas in front with his brother Nick behind him at night on Acatenango, Volcán Fuego erupting in the dark behind them." />
+          <div class="fc-body"><div class="fc-title">We Climbed One Volcano and Watched Another Erupt All Night</div><div class="fc-date">December 2026</div></div>
+        </a>
+        <a class="feed-card" href="#el-salvador">
+          <img src="assets/lukas-lasantorchas-lunch.jpg" alt="The long lunch table at Las Antorchas in Antigua, loaded with tomahawk steak boards, fries, and salsas." />
+          <div class="fc-body"><div class="fc-title">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</div><div class="fc-date">December 2026</div></div>
+        </a>
+      </div>
+    </section>
+
     <nav class="post-index" aria-label="All posts">
       <div class="wrap">
-        <h2>Posts</h2>
+        <h2>All posts</h2>
         <ol>
-          <li><a href="#we-climbed-one-volcano">I Lent a Stranger My Shoes on a Volcano — the story, told in full in Post No. 2 below</a><span class="idx-date">December 2026</span></li>
-          <li><a href="#i-met-ryan-trahan">I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</a><span class="idx-date">Dec 10, 2026</span></li>
-          <li><a href="#we-climbed-one-volcano">We Climbed One Volcano and Watched Another Erupt All Night</a><span class="idx-date">December 2026</span></li>
-          <li><a href="#el-salvador">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</a><span class="idx-date">December 2026</span></li>
+          <li><a href="https://dennisyu.com/lukas-santosuosso/">Guest post on Dennis Yu's blog: I Lent a Stranger My Shoes on a Volcano</a><span class="idx-date">December 2026</span></li>
           <li><a href="#through-my-lens">I Carried the Camera: The Trip Through My Lens</a><span class="idx-date">Dec 14, 2026</span></li>
           <li><a href="#coatepeque">A Crater Rim in the Morning, a Lake by Afternoon</a><span class="idx-date">Dec 14, 2026</span></li>
           <li><a href="#talking-about-isabella">The Hardest Part of the Trip Was Talking Into a Camera</a><span class="idx-date">Dec 14, 2026</span></li>
@@ -1289,7 +1372,7 @@
             <figcaption>Golden hour above the clouds, December 6. The trip that started with a bus ride and ended with a family I didn't have before.</figcaption>
           </figure>
 
-          <p>I didn't know it when I got on that bus in Antigua, but the Guatemala trip was the sendoff I needed: a volcano, a crater lake, a pair of shoes I'll never see again, and two people — Nick, who has always been there, and Dennis, who showed up out of nowhere and stayed. Dennis wrote about all of it on his site, <a href="https://dennisyu.com/isabella/">here</a>, and Nick's version of the story is on <a href="https://nicksantosuosso.com/">his blog</a>.</p>
+          <p>I didn't know it when I got on that bus in Antigua, but the Guatemala trip was the sendoff I needed: a volcano, a crater lake, a pair of shoes I'll never see again, and two people — Nick, who has always been there, and Dennis, who showed up out of nowhere and stayed. Dennis wrote about all of it on his site, <a href="https://dennisyu.com/people/lukas-santosuosso/">here</a>, and Nick's version of the story is on <a href="https://nicksantosuosso.com/">his blog</a>.</p>
 
           <figure class="story">
             <img src="assets/lukas-car-coffee.jpg" width="1320" height="1760" loading="lazy" alt="Me in the back seat of a car, holding up a branch covered in ripe red coffee cherries." />
