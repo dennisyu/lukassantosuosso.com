@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
-"""Check lukassantosuosso.com. Local files by default, --live for the published site. Standard library only."""
+"""Check a one-page GitHub Pages site. Local files by default, --live for the published site. Standard library only.
+
+The site address comes from the CNAME file, so this file works unchanged in another repo.
+"""
 import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-BASE = "https://lukassantosuosso.com/"
-PAGES = {"index.html": "", "isabella/index.html": "isabella/"}
+DOMAIN = (ROOT / "CNAME").read_text().strip()
+BASE = f"https://{DOMAIN}/"
+PAGES = {n: n[: -len("index.html")] for n in ("index.html", "isabella/index.html") if (ROOT / n).is_file()}
 LIVE = "--live" in sys.argv
-HELD = {"index.html": "look for my brother Nick's name in PayPal", "isabella/index.html": "Look for his name in PayPal before sending."}
+# Wording that must not change until Dennis says so.
+HELD = {"lukassantosuosso.com": {"index.html": "look for my brother Nick's name in PayPal", "isabella/index.html": "Look for his name in PayPal before sending."}}.get(DOMAIN, {})
 bad = []
 
 
@@ -60,13 +65,14 @@ for name, path in PAGES.items():
     p.feed(html)
     refs = p.refs | set(re.findall(r'url\("?([^")]+\.(?:jpg|webp|png|woff2))"?\)', html))
     files = set()
+    temporary = {r for r in refs if "googleusercontent.com" in r}
+    if temporary:
+        bad.append(f"{name}: {len(temporary)} pictures use temporary Google addresses, which expire")
     for ref in refs | p.links:
         if ref.startswith(("mailto:", "tel:", "data:")):
             continue
         full = urllib.parse.urljoin(BASE + path, ref)
         url, frag = urllib.parse.urldefrag(full)
-        if "googleusercontent.com" in url:
-            bad.append(f"{name}: temporary Google picture address: {url[:70]}")
         if url == BASE + path and frag and frag not in p.ids:
             bad.append(f"{name}: #{frag} goes nowhere")
         if url.startswith(BASE):
@@ -87,15 +93,16 @@ for name, path in PAGES.items():
         bad.append(f"{name}: duplicate ids")
     if p.h1 != 1:
         bad.append(f"{name}: {p.h1} main headings, expected 1")
-    bad += [f"{name}: no alt text on {s}" for s in p.noalt] + [f"{name}: no size on {s}" for s in p.nosize]
-    if HELD[name] not in html.replace("&#39;", "'"):
+    bad += [f"{name}: no alt text on {s}" for s in p.noalt] + [f"{name}: no size on {s}" for s in p.nosize if s not in temporary]
+    if name in HELD and HELD[name] not in html.replace("&#39;", "'"):
         bad.append(f"{name}: the held PayPal wording changed")
     for block in re.findall(r'<script type="application/ld\+json">([\s\S]*?)</script>', html):
         json.loads(block)
     if name == "index.html":
         posts, cards = len(re.findall(r"<article\b", html)), html.count('class="feed-card"')
-        if not (posts == cards == int(re.search(r"<b>(\d+)</b><span>Posts", html)[1]) == int(re.search(r"(\d+) posts ·", html)[1])):
-            bad.append(f"post count does not match: {posts} posts, {cards} cards")
+        said = [int(n) for pair in re.findall(r"<b>(\d+)</b>\s*<span>Posts|(\d+) posts ·", html) for n in pair if n]
+        if {posts, cards, *said} != {posts}:
+            bad.append(f"post count does not match: {posts} posts, {cards} cards, the page says {said}")
     print(f"{name}: {len(files)} files and pages, {len(p.links)} links")
 
 with ThreadPoolExecutor(8) as ex:
