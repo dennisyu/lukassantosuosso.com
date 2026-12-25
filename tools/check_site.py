@@ -14,7 +14,10 @@ BASE = f"https://{DOMAIN}/"
 PAGES = {n: n[: -len("index.html")] for n in ("index.html", "isabella/index.html") if (ROOT / n).is_file()}
 LIVE = "--live" in sys.argv
 # Wording that must not change until Dennis says so.
-HELD = {"lukassantosuosso.com": {"index.html": "look for my brother Nick's name in PayPal", "isabella/index.html": "Look for his name in PayPal before sending."}}.get(DOMAIN, {})
+HELD = {
+    "lukassantosuosso.com": {"index.html": "look for my brother Nick's name in PayPal", "isabella/index.html": "Look for his name in PayPal before sending."},
+    "nicksantosuosso.com": {"index.html": "Look for my name, Nick, in PayPal.", "isabella/index.html": "Look for my name in PayPal before sending."},
+}.get(DOMAIN, {})
 bad = []
 
 
