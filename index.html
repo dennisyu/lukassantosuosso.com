@@ -12,19 +12,24 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="The personal blog of Lukas Santosuosso — eight posts: I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket, We Climbed One Volcano and Watched Another Erupt All Night, Steak Boards Bigger Than the Table, I Carried the Camera: The Trip Through My Lens, A Crater Rim in the Morning, a Lake by Afternoon, The Hardest Part of the Trip Was Talking Into a Camera, I Ship Out on December 27, and An AI Planned This Trip — and Then Built This Website." />
-    <meta property="og:type" content="article" />
-    <meta property="og:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
-    <meta property="og:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
-    <meta property="og:image" content="assets/lukas-sunset-portrait.jpg" />
-    <meta property="og:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him." />
+    <meta name="description" content="I climbed volcanoes in Guatemala and El Salvador with my brother Nick. On December 27 I ship out for Army basic training. Read the stories and meet our sister, Isabella." />
+    <link rel="canonical" href="https://lukassantosuosso.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lukas Santosuosso" />
+    <meta property="og:url" content="https://lukassantosuosso.com/" />
+    <meta property="og:title" content="Lukas Santosuosso | Stories From Before I Ship Out" />
+    <meta property="og:description" content="I climbed volcanoes in Guatemala and El Salvador with my brother Nick. On December 27 I ship out for Army basic training. Read the stories and meet our sister, Isabella." />
+    <meta property="og:image" content="https://lukassantosuosso.com/assets/share-lukas.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, making a peace sign." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket — Lukas Santosuosso" />
-    <meta name="twitter:description" content="Lukas Santosuosso on meeting Ryan Trahan mid-challenge as a kid in an orange hoodie — and how one small thing, worked every day, connects that sidewalk to a volcano climb, six days of adventures across Guatemala and El Salvador, and help for his sister Isabella." />
-    <meta name="twitter:image" content="assets/lukas-sunset-portrait.jpg" />
-    <meta name="twitter:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, a sea of clouds behind him." />
+    <meta name="twitter:title" content="Lukas Santosuosso | Stories From Before I Ship Out" />
+    <meta name="twitter:description" content="I climbed volcanoes in Guatemala and El Salvador with my brother Nick. On December 27 I ship out for Army basic training. Read the stories and meet our sister, Isabella." />
+    <meta name="twitter:image" content="https://lukassantosuosso.com/assets/share-lukas.jpg" />
+    <meta name="twitter:image:alt" content="Lukas Santosuosso in golden sunset light on the Acatenango trail, making a peace sign." />
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <title>Lukas Santosuosso — Blog</title>
+    <title>Lukas Santosuosso | Stories From Before I Ship Out</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,500&family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -37,7 +42,7 @@
         --bg-soft: #f4f2ee;
         --ink: #201a15;
         --ink-soft: #57504a;
-        --ink-faint: #8a8178;
+        --ink-faint: #6f665d;
         --line: #e3ded6;
         --accent: #b3401e;
         --accent-soft: #fbeee8;
@@ -117,35 +122,6 @@
       .family-code { display: block; max-width: 15rem; margin: 0 auto; }
       .family-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 0.18em; }
 
-      /* ---------- Post index ---------- */
-      .post-index {
-        border-bottom: 1px solid var(--line);
-        padding: 1.1rem 0 1.2rem;
-      }
-      .post-index .wrap { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.4rem; }
-      .post-index h2 {
-        font-family: "Archivo", system-ui, sans-serif;
-        font-size: 0.8rem;
-        font-weight: 700;
-        letter-spacing: 0.14em;
-        text-transform: uppercase;
-        color: var(--ink-faint);
-        margin: 0;
-      }
-      .post-index ol {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 0.35rem 1.4rem;
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        font-family: "Archivo", system-ui, sans-serif;
-        font-size: 0.95rem;
-        font-weight: 600;
-      }
-      .post-index a { color: var(--ink); text-decoration: none; }
-      .post-index a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
-      .post-index .idx-date { color: var(--ink-faint); font-weight: 500; font-size: 0.85rem; margin-left: 0.35rem; }
 
       /* ---------- Article ---------- */
       article { padding: 2.5rem 0 1rem; }
@@ -156,10 +132,10 @@
         font-weight: 700;
         letter-spacing: 0.14em;
         text-transform: uppercase;
-        color: var(--hoodie);
+        color: var(--accent);
         margin: 0 0 0.9rem;
       }
-      h1, article.post h2.post-title {
+      article h2.post-title {
         font-size: clamp(2.1rem, 6vw, 3.15rem);
         line-height: 1.06;
         font-weight: 600;
@@ -223,6 +199,8 @@
         color: var(--ink-soft);
         text-align: center;
       }
+
+      figure.story.tall img { max-width: 30rem; margin: 0 auto; }
 
       .duo {
         display: grid;
@@ -322,7 +300,7 @@
       .hero-x { position: relative; min-height: 92svh; display: flex; flex-direction: column; justify-content: space-between; color: #fff; overflow: hidden; background: #171310; }
       .hero-x::before { content: ""; position: absolute; inset: 0; background: url("assets/lukas-sunset-portrait.jpg") center / cover no-repeat; animation: heroZoom 24s ease-in-out infinite alternate; }
       @keyframes heroZoom { from { transform: scale(1); } to { transform: scale(1.08); } }
-      @media (prefers-reduced-motion: reduce) { .hero-x .hero-bg { animation: none; } }
+      @media (prefers-reduced-motion: reduce) { .hero-x::before { animation: none; } }
       .hero-x::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,6,4,.38) 0%, rgba(10,6,4,0) 30%, rgba(10,6,4,0) 45%, rgba(10,6,4,.78) 100%); }
       .hero-x .hero-top, .hero-x .hero-bottom { position: relative; z-index: 1; }
       .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.1rem 1.25rem; max-width: 72rem; margin: 0 auto; width: 100%; }
@@ -351,22 +329,32 @@
       .highlights img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); padding: 2px; background: var(--bg); display: block; margin: 0 auto .35rem; }
       .feed { max-width: 72rem; margin: 0 auto; padding: 1rem 1.25rem 0; }
       .feed h2 { font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-faint); margin: 0 0 .9rem; }
-      .feed-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+      .feed-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+      @media (min-width: 60rem) { .feed-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; } }
       .feed-card { text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg); display: block; }
-      .feed-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+      .feed-card img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; object-position: 50% 35%; display: block; }
       .feed-card .fc-body { padding: .85rem 1rem 1rem; }
       .feed-card .fc-title { font-family: "Archivo", system-ui, sans-serif; font-weight: 700; font-size: 1rem; line-height: 1.3; }
       .feed-card .fc-date { color: var(--ink-faint); font-family: "Archivo", system-ui, sans-serif; font-size: .8rem; margin-top: .3rem; }
+
+      /* ---------- Galleries ---------- */
+      .gallery { columns: 2; column-gap: .8rem; width: min(72rem, calc(100vw - 2.5rem)); margin: 0 0 2rem 50%; transform: translateX(-50%); }
+      .gallery figure { break-inside: avoid; margin: 0 0 1.1rem; }
+      .gallery a { display: block; }
+      .gallery img { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--bg-soft); }
+      .gallery figcaption { margin-top: .4rem; font-size: .92rem; line-height: 1.4; color: var(--ink-soft); }
+      @media (min-width: 48rem) { .gallery { columns: 3; column-gap: 1rem; } }
+      @media (min-width: 68rem) { .gallery { columns: 4; } }
     </style>
       <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"Blog","name":"Lukas Santosuosso — Blog","url":"https://lukassantosuosso.com/","author":{"@type":"Person","name":"Lukas Santosuosso","url":"https://lukassantosuosso.com/"},"blogPost":[{"@type":"BlogPosting","headline":"I Carried the Camera: The Trip Through My Lens","url":"https://lukassantosuosso.com/#through-my-lens","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"A Crater Rim in the Morning, a Lake by Afternoon","url":"https://lukassantosuosso.com/#coatepeque","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"The Hardest Part of the Trip Was Talking Into a Camera","url":"https://lukassantosuosso.com/#talking-about-isabella","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"I Ship Out on December 27","url":"https://lukassantosuosso.com/#i-ship-out-december-27","datePublished":"2026-12-14"},{"@type":"BlogPosting","headline":"An AI Planned This Trip — and Then Built This Website","url":"https://lukassantosuosso.com/#the-ai-that-planned-this-trip","datePublished":"2026-12-14"}]}
+    {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://lukassantosuosso.com/#website", "url": "https://lukassantosuosso.com/", "name": "Lukas Santosuosso", "publisher": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "Person", "@id": "https://lukassantosuosso.com/#lukas", "name": "Lukas Santosuosso", "url": "https://lukassantosuosso.com/", "image": "https://lukassantosuosso.com/assets/share-lukas.jpg", "sibling": [{"@type": "Person", "name": "Nikolas Santosuosso", "alternateName": "Nick Santosuosso", "url": "https://nicksantosuosso.com/"}, {"@type": "Person", "name": "Isabella Santosuosso", "url": "https://lukassantosuosso.com/isabella/"}]}, {"@type": "Blog", "@id": "https://lukassantosuosso.com/#blog", "url": "https://lukassantosuosso.com/", "name": "Lukas Santosuosso", "author": {"@id": "https://lukassantosuosso.com/#lukas"}, "blogPost": [{"@type": "BlogPosting", "headline": "I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket", "url": "https://lukassantosuosso.com/#i-met-ryan-trahan", "datePublished": "2026-12-10", "image": "https://lukassantosuosso.com/assets/thumbs/lukas-ryan-trahan-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "We Climbed One Volcano and Watched Another Erupt All Night", "url": "https://lukassantosuosso.com/#we-climbed-one-volcano", "datePublished": "2026-12-11", "image": "https://lukassantosuosso.com/assets/thumbs/lukas-fuego-night-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub", "url": "https://lukassantosuosso.com/#el-salvador", "datePublished": "2026-12-11", "image": "https://lukassantosuosso.com/assets/thumbs/lukas-lasantorchas-lunch-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "I Carried the Camera: The Trip Through My Lens", "url": "https://lukassantosuosso.com/#through-my-lens", "datePublished": "2026-12-14", "image": "https://lukassantosuosso.com/assets/gallery/checking-the-shot-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "A Crater Rim in the Morning, a Lake by Afternoon", "url": "https://lukassantosuosso.com/#coatepeque", "datePublished": "2026-12-14", "image": "https://lukassantosuosso.com/assets/gallery/trio-crater-wide-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "The Hardest Part of the Trip Was Talking Into a Camera", "url": "https://lukassantosuosso.com/#talking-about-isabella", "datePublished": "2026-12-14", "image": "https://lukassantosuosso.com/assets/gallery/morning-dec-10-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "I Ship Out on December 27", "url": "https://lukassantosuosso.com/#i-ship-out-december-27", "datePublished": "2026-12-14", "image": "https://lukassantosuosso.com/assets/thumbs/lukas-sunrise-summit-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}, {"@type": "BlogPosting", "headline": "An AI Planned This Trip — and Then Built This Website", "url": "https://lukassantosuosso.com/#the-ai-that-planned-this-trip", "datePublished": "2026-12-14", "image": "https://lukassantosuosso.com/assets/gallery/antigua-arch-560.webp", "author": {"@id": "https://lukassantosuosso.com/#lukas"}}]}]}
     </script>
   </head>
   <body>
     <header class="hero-x">
       <div class="hero-top">
         <div class="hero-id">
-          <img src="assets/lukas-sunset-portrait.jpg" alt="" />
+          <img src="assets/thumbs/lukas-sunset-portrait-160.webp" width="160" height="160" alt="" />
           <div>
             <div class="h-name">Lukas Santosuosso</div>
             <div class="h-loc">Acatenango, Guatemala</div>
@@ -375,67 +363,73 @@
         <a class="hero-pill" href="/isabella/">For my sister Isabella</a>
       </div>
       <div class="hero-bottom">
-        <p class="hero-name">Lukas<br />Santosuosso</p>
+        <h1 class="hero-name">Lukas<br />Santosuosso</h1>
         <p class="hero-quote">&ldquo;I was born for this.&rdquo;</p>
         <p class="hero-tag">I run. I climb things. If there's a trail, a ruin, or a wave — I'm in.</p>
         <div class="hero-stats">
-          <div><b>9</b><span>Posts</span></div>
+          <div><b>8</b><span>Posts</span></div>
           <div><b>2</b><span>Volcanoes</span></div>
           <div><b>2</b><span>Countries</span></div>
           <div><b>Dec 27</b><span>Ships out</span></div>
         </div>
         <div class="hero-cta">
           <a class="cta-main" href="#feed">Read the stories</a>
-          <a class="cta-alt" href="https://dennisyu.com/lukas-santosuosso/">The shoe story, in full</a>
+          <a class="cta-alt" href="#we-climbed-one-volcano">The volcano story</a>
         </div>
       </div>
     </header>
 
     <div class="highlights" aria-label="Highlights">
-      <a href="#we-climbed-one-volcano"><img src="assets/lukas-sunset-portrait.jpg" alt="" />Golden hour</a>
-      <a href="#we-climbed-one-volcano"><img src="assets/lukas-fuego-night.jpg" alt="" />Fuego night</a>
-      <a href="#we-climbed-one-volcano"><img src="assets/lukas-hiking-portrait.jpg" alt="" />The trail</a>
-      <a href="#we-climbed-one-volcano"><img src="assets/lukas-tent-p139.jpg" alt="" />Basecamp</a>
-      <a href="#i-met-ryan-trahan"><img src="assets/lukas-ryan-trahan.jpg" alt="" />Ryan Trahan</a>
-      <a href="#el-salvador"><img src="assets/lukas-lasantorchas-lunch.jpg" alt="" />Antigua</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/thumbs/lukas-sunset-portrait-160.webp" width="160" height="160" decoding="async" alt="" />Golden hour</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/thumbs/lukas-fuego-night-160.webp" width="160" height="160" decoding="async" alt="" />Fuego night</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/thumbs/lukas-hiking-portrait-160.webp" width="160" height="160" decoding="async" alt="" />The trail</a>
+      <a href="#we-climbed-one-volcano"><img src="assets/thumbs/lukas-sunrise-summit-160.webp" width="160" height="160" decoding="async" alt="" />Sunrise</a>
+      <a href="#i-met-ryan-trahan"><img src="assets/thumbs/lukas-ryan-trahan-160.webp" width="160" height="160" decoding="async" alt="" />Ryan Trahan</a>
+      <a href="#el-salvador"><img src="assets/thumbs/lukas-lasantorchas-lunch-160.webp" width="160" height="160" decoding="async" alt="" />Antigua</a>
     </div>
 
     <section class="feed" id="feed" aria-label="The feed">
-      <h2>The feed</h2>
+      <h2>All 8 posts</h2>
       <div class="feed-grid">
         <a class="feed-card" href="#i-met-ryan-trahan">
-          <img src="assets/lukas-ryan-trahan.jpg" alt="A young Lukas Santosuosso in an orange hoodie standing with Ryan Trahan outside a brick storefront." />
+          <img src="assets/thumbs/lukas-ryan-trahan-560.webp" width="560" height="746" loading="lazy" decoding="async" alt="Me in an orange hoodie standing with Ryan Trahan outside a brick storefront." />
           <div class="fc-body"><div class="fc-title">I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</div><div class="fc-date">Dec 10, 2026</div></div>
         </a>
         <a class="feed-card" href="#we-climbed-one-volcano">
-          <img src="assets/lukas-fuego-night.jpg" alt="Lukas in front with his brother Nick behind him at night on Acatenango, Volcán Fuego erupting in the dark behind them." />
-          <div class="fc-body"><div class="fc-title">We Climbed One Volcano and Watched Another Erupt All Night</div><div class="fc-date">December 2026</div></div>
+          <img src="assets/thumbs/lukas-fuego-night-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in front with my brother Nick behind me at night on Acatenango, Volcán de Fuego erupting in the dark." />
+          <div class="fc-body"><div class="fc-title">We Climbed One Volcano and Watched Another Erupt All Night</div><div class="fc-date">Dec 11, 2026</div></div>
         </a>
         <a class="feed-card" href="#el-salvador">
-          <img src="assets/lukas-lasantorchas-lunch.jpg" alt="The long lunch table at Las Antorchas in Antigua, loaded with tomahawk steak boards, fries, and salsas." />
-          <div class="fc-body"><div class="fc-title">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</div><div class="fc-date">December 2026</div></div>
+          <img src="assets/thumbs/lukas-lasantorchas-lunch-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="The long lunch table at Las Antorchas in Antigua, loaded with tomahawk steak boards, fries and salsas." />
+          <div class="fc-body"><div class="fc-title">Steak Boards Bigger Than the Table, Ruins With Nobody in Them, and a Waterfall That Doubles as a Hot Tub</div><div class="fc-date">Dec 11, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#through-my-lens">
+          <img src="assets/gallery/checking-the-shot-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in sunglasses checking my camera on the crater rim of the Santa Ana volcano, the green lake below." />
+          <div class="fc-body"><div class="fc-title">I Carried the Camera: The Trip Through My Lens</div><div class="fc-date">Dec 14, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#coatepeque">
+          <img src="assets/gallery/trio-crater-wide-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick, Dennis Yu and me small in front of the wide crater and its bright green lake." />
+          <div class="fc-body"><div class="fc-title">A Crater Rim in the Morning, a Lake by Afternoon</div><div class="fc-date">Dec 14, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#talking-about-isabella">
+          <img src="assets/gallery/morning-dec-10-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a blue T-shirt at an outdoor table with a striped cloth, holding my phone and looking at the camera." />
+          <div class="fc-body"><div class="fc-title">The Hardest Part of the Trip Was Talking Into a Camera</div><div class="fc-date">Dec 14, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#i-ship-out-december-27">
+          <img src="assets/thumbs/lukas-sunrise-summit-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a hooded jacket at sunrise near the top of Acatenango, a volcano cone above the clouds behind me." />
+          <div class="fc-body"><div class="fc-title">I Ship Out on December 27</div><div class="fc-date">Dec 14, 2026</div></div>
+        </a>
+        <a class="feed-card" href="#the-ai-that-planned-this-trip">
+          <img src="assets/gallery/antigua-arch-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me, Nick, Dennis Yu and Mark Wagner standing on the cobblestones in front of the yellow Santa Catalina Arch in Antigua." />
+          <div class="fc-body"><div class="fc-title">An AI Planned This Trip — and Then Built This Website</div><div class="fc-date">Dec 14, 2026</div></div>
         </a>
       </div>
     </section>
 
-    <nav class="post-index" aria-label="All posts">
-      <div class="wrap">
-        <h2>All posts</h2>
-        <ol>
-          <li><a href="https://dennisyu.com/lukas-santosuosso/">Guest post on Dennis Yu's blog: I Lent a Stranger My Shoes on a Volcano</a><span class="idx-date">December 2026</span></li>
-          <li><a href="#through-my-lens">I Carried the Camera: The Trip Through My Lens</a><span class="idx-date">Dec 14, 2026</span></li>
-          <li><a href="#coatepeque">A Crater Rim in the Morning, a Lake by Afternoon</a><span class="idx-date">Dec 14, 2026</span></li>
-          <li><a href="#talking-about-isabella">The Hardest Part of the Trip Was Talking Into a Camera</a><span class="idx-date">Dec 14, 2026</span></li>
-          <li><a href="#i-ship-out-december-27">I Ship Out on December 27</a><span class="idx-date">Dec 14, 2026</span></li>
-          <li><a href="#the-ai-that-planned-this-trip">An AI Planned This Trip — and Then Built This Website</a><span class="idx-date">Dec 14, 2026</span></li>
-        </ol>
-      </div>
-    </nav>
-
     <main class="wrap">
       <article id="i-met-ryan-trahan">
         <p class="post-label">Featured post</p>
-        <h1>I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</h1>
+        <h2 class="post-title">I Met Ryan Trahan Holding a Dollar Bill and a Shopping Basket</h2>
         <p class="dek">Years before the volcano, I was a kid in an orange hoodie standing next to a guy in the middle of a challenge. No studio. No setup. Just a brick wall, a plastic basket, and a lesson I didn't know I was learning.</p>
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
@@ -478,17 +472,17 @@
             <figcaption>Me on the Acatenango trail, December 6, 2026. Still smiling. The mountain hadn't gotten serious yet.</figcaption>
           </figure>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Me from behind on the Acatenango trail, arms wide, trekking poles in both hands, looking out over the pines." />
             <figcaption>About 70 minutes in — arms out, pack loaded, dust everywhere. This is right around where the hike stopped being a hike and started being a team.</figcaption>
           </figure>
 
           <div class="duo">
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/lukas-trail-group-horses.jpg" width="1400" height="1867" loading="lazy" alt="Me at left with Mark Wagner and Dennis Yu at a rest stop high on the Acatenango trail, above the clouds — my brother Nick is behind us with the pack horses coming up the trail." />
               <figcaption>A rest stop above the clouds — me at left, Mark next to me, Dennis at right, pack horses working their way up behind us.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Me at left with Mark Wagner and Dennis Yu on volcanic scree high on Acatenango, above a sea of clouds." />
               <figcaption>Higher up, same story: me at left, Mark in the middle, Dennis at right, standing on volcanic rock above the clouds.</figcaption>
             </figure>
@@ -498,21 +492,21 @@
 
           <p>Small thing. Worked every day. Turned into help for people. Sound familiar?</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside our shelter at Acatenango basecamp: me at left on my phone, gear spread across the floor in front of me, and one of our fellow hikers resting on a mat in the back." />
             <figcaption>Basecamp, first night. I'm at left on my phone — everyone conserving energy while Fuego put on its show outside.</figcaption>
           </figure>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-sunset-portrait.jpg" width="1200" height="1600" loading="lazy" alt="Me in golden sunset light on the Acatenango trail, a sea of clouds behind me, making a peace sign." />
             <figcaption>Golden hour above the clouds, that same evening. Some views you don't have to exaggerate.</figcaption>
           </figure>
 
           <h3>Now the help has a name: Isabella.</h3>
 
-          <p>My older sister, Isabella, is facing surgery and recovery for two tumors, and our family is raising money for her care. No fluff here — that's the situation, and it matters more than every mountain on this page combined.</p>
+          <p>Doctors found two tumors in my older sister, Isabella, this year, and she was transferred to MD Anderson. Our family is asking for help with her medical bills. No fluff here — that's the situation, and it matters more than every mountain on this page combined.</p>
 
-          <p>Read her story and support her here: <a href="https://dennisyu.com/isabella/">Isabella's page</a>. If you give, it goes through the QR code below — that's the one route, and it's my brother Nick's.</p>
+          <p>Read her story on <a href="/isabella/">the page we made for her</a>, or on <a href="https://dennisyu.com/isabella/">Dennis's page for her</a>. If you want to give, you can use the QR code below. It's my brother Nick's.</p>
 
           <figure class="donate-qr">
             <a class="family-code" href="/isabella/#personal-gift" aria-label="Open the giving options for my sister Isabella"><img src="assets/isabella-donation-qr.jpg" width="600" height="600" alt="The PayPal QR code for donating to my sister Isabella's care." /></a>
@@ -526,7 +520,7 @@
               <img src="assets/lukas-lasantorchas-lunch.jpg" width="1600" height="1200" loading="lazy" alt="Our long lunch table at Las Antorchas in Antigua, loaded with tomahawk steak boards, fries, and salsas — Dennis is at front right, and I'm at the table with our hiking group." />
               <figcaption>The next day: tomahawk lunch at Las Antorchas in Antigua. Dennis is front right. The steak boards were not a metaphor.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/lukas-icecream-group.jpg" width="1400" height="1867" loading="lazy" alt="Me at left with Dennis in a blue polo shirt, holding ice-cream cups with our hiking group inside an ice-cream shop in Antigua." />
               <figcaption>Ice cream in Antigua — me at left, Dennis in the blue polo, and our hiking group. Post-volcano recovery, part two.</figcaption>
             </figure>
@@ -549,7 +543,7 @@
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
-          <time datetime="2026-12">December 2026</time>
+          <time datetime="2026-12-11">December 11, 2026</time>
         </div>
 
         <div class="body">
@@ -568,17 +562,17 @@
 
           <p>We solved things. All day. Gear got shared, loads got redistributed, nobody got left behind — and yes, somewhere in there my spare pair of shoes ended up on Dennis's feet, because his weren't going to make the climb and mine fit. That's the whole story. It took four seconds. Then we kept climbing.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-nmd-carry-early.jpg" width="1200" height="1600" loading="lazy" alt="Me from behind on the Acatenango trail, arms wide, trekking poles in both hands, looking out over the pines." />
             <figcaption>Arms out on the trail. When the plan is just "keep going up," morale is a strategy.</figcaption>
           </figure>
 
           <div class="duo">
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/lukas-trail-group-horses.jpg" width="1400" height="1867" loading="lazy" alt="Me at left with Mark Wagner and Dennis Yu at a rest stop high on the Acatenango trail, above the clouds — my brother Nick is behind us with the pack horses coming up the trail." />
               <figcaption>A rest stop above the clouds — me at left, Mark in the middle, Dennis at right. Even the pack horses behind us were working as a team.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/lukas-trail-group.jpg" width="1200" height="1600" loading="lazy" alt="Me at left with Mark Wagner and Dennis Yu on volcanic scree high on Acatenango, above a sea of clouds." />
               <figcaption>Higher. Hotter. Dustier. Still grinning — me at left, Mark next to me, Dennis at right, above a sea of clouds.</figcaption>
             </figure>
@@ -586,12 +580,12 @@
 
           <p>That's the part people get wrong about trips like this. They think the win is the summit. The win is finding out, fast, who you can rely on when things get uncomfortable. By basecamp, I knew.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-tent-p139.jpg" width="1200" height="1600" loading="lazy" alt="Inside our shelter at Acatenango basecamp: me at left on my phone, gear spread across the floor in front of me, and one of our fellow hikers resting on a mat in the back." />
             <figcaption>Basecamp, first night. Me at left, recharging. Outside, the main event was just getting started.</figcaption>
           </figure>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-sunset-portrait.jpg" width="1200" height="1600" loading="lazy" alt="Me in golden sunset light on the Acatenango trail, a sea of clouds behind me, making a peace sign." />
             <figcaption>Golden hour above the clouds. This is the part of the climb I'll remember when I'm old.</figcaption>
           </figure>
@@ -602,12 +596,12 @@
 
           <p>It's hard to explain to anyone who wasn't there. The sky is completely dark, the air is freezing, and a mountain is on fire in front of you like it's nothing. You don't sleep through that. You watch it — and you look out for each other while you do, because at 4 AM we were going up again.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-fuego-glow-night.jpg" width="1320" height="2347" loading="lazy" alt="Me at left with my brother Nick in his purple balaclava and headlamp at right, at night on Acatenango, with Volcán Fuego glowing red behind us." />
             <figcaption>Me and Nick that night, Fuego glowing red over our shoulders. Photos don't do the sound justice — it rumbled like weather.</figcaption>
           </figure>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-fuego-night.jpg" width="1200" height="1600" loading="lazy" alt="Me in front with my brother Nick behind me in his purple balaclava and headlamp, at night on Acatenango, with Volcán Fuego erupting and lava flowing in the dark behind us." />
             <figcaption>Me in front, Nick behind me in the purple balaclava — lava running down Fuego in the dark. It never really stopped.</figcaption>
           </figure>
@@ -622,136 +616,36 @@
 
           <p>It was true. Cold, dark, tired, a volcano erupting in front of me — I wasn't wishing I was anywhere else. Some people are built for couches. I think I might be built for this.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-sunrise-summit.jpg" width="1320" height="1760" loading="lazy" alt="Me in a hooded jacket at sunrise near the top of Acatenango, a volcano cone rising above the clouds behind me." />
             <figcaption>Sunrise, December 7. That's what the 4 AM alarm was for.</figcaption>
           </figure>
 
           <p>Here's the 80/20 of the whole climb, if you want it: 20 percent fitness, 80 percent the people next to you and whether you solve problems or collect them. We collected zero. And the week was just getting started.</p>
 
-                    <h3>Gallery: Acatenango, frame by frame</h3>
+          <h3>Gallery: Acatenango, frame by frame</h3>
 
-          <p>The climb in pictures — trail dust, basecamp at 3,600 meters, Fuego erupting across the saddle all night, and the 4 AM push to a 3,976-meter summit. Every frame below is from the verified trip archive, checked one by one.</p>
+          <p>The climb in pictures: trail dust, basecamp at 3,600 meters, Fuego erupting across the saddle all night, and the 4 AM push to a 3,976-meter summit. Tap any photo to see it bigger.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOBCntQRg5hCtINkeZz6AFBsYl-jM9mvt7nw9MU1dpqAH7Zh1sFbJrrsuVw6E08kBObzN-5eiKpk2D9ce5cUXOJ2AbR7cP-JesCyo855EH-Bzh6=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMlHQbPXyh2gqxb22JMn-R_qu-YgQpUOluvxxgdzSVGuLZKjc6XjnbuIYKLLd_28N446qoo8BGThQn8rDxT23oZKfJUquNOj9UHZXAkPVVtGQ0R=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMpsqp51t2_spnSB7KcXtg3uG-GdPl001n1TcuiBYsYr8T9ZriU-YISSKW80_xzfRPJ_bvHgkWgiJoo8Bk7bmlmyeX62JCdNSC9eC45qEE0NYzP=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBO-Uqa5zQV4EiNPCqcEOWjYovTou7LtMXhfUI1T2-fEXfiinu-EkadNbah3Fe3JQO4hnCnol54fXFu4O0TEhE1a29kolLs1G_dI5-mApAeitB6h=s1200" loading="lazy" alt="Me with Mark Wagner and Dennis Yu on the Acatenango trail — Nick's on the trail behind us · December 6, 2026." />
-              <figcaption>Me with Mark Wagner and Dennis Yu on the Acatenango trail — Nick's on the trail behind us · December 6, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMsdgO8oj_XTMoXa0cniunvdH1HN55kXQgHrz1P9VIcQTyZMNeWADBr3074Dsdkd9tGYB869ZVo7Z_QapCrVdp3FlGxmKlXB_oET3lFifYsq_Po=s1200" loading="lazy" alt="Me with Mark Wagner and Dennis Yu on the Acatenango trail, Guatemala · December 6–7, 2026." />
-              <figcaption>Me with Mark Wagner and Dennis Yu on the Acatenango trail, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM22wbWmvGLXC7EJueEUhDQ1eD-raGgi3bkSHeJIAToGbWJwl0eoLu5kWgLBJTZBez1DfvRed17VJjWPwhsCfty2WrB-O9h2FHDPrZzZdxdZxnB=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOBprPNWN-rOMz9aw3pqauTzioLWnByJYeOnQMrGgdg5-hl0m_6wzw6TNb26ml0F3eJ5JSmSgq45jMmqPDHwVDKtbdbWs-0pD___xYN-BtaabRm=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOqjLlQUsMSiAbxIQKwN-lQptr28PNm8qqCphp2y1CVQ5Dip7h-PaSlBaYqzeLo6Z7gcsqhZsXJOKfv8dchcJOa2M_jIyemh8zqtKkE6svC5Ozy=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP3d7XBLtt0a0mCYrv5iB-mhzrQoPWN-j8Y8D1sS8XodwRVdrCtAB7jXFHsqqe5MeMidT8cXGSxsIV4mI6MbImBIbG5Y9gdrLruxI5PtpJfMAOw=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBO8MfwXUESszOgZORgZ1fOhz3nkoujlfZJNHRMEzsHS61RrHrFQe7xQcIbaUV6i8R7a_BHPdD0iDbIutdsDK03o9W62DNJJO-8DIAlFr-qjzWY=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOObQFywRomdoRSokqQ97AdzH6fss0y4zechS_Gzv4OfmHZolWskEmGGbLgyP3U3QO41lP_nlLKzuzjSaPsHO-SDqG7gWAaDSImBA9wCj5ZqLyy=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOQAva0KieJQmJdTk3mo4nNPRilp7GhmR0QaYLa62Vnz88r6byQ2jEmutTzTUX7tuacorA6fJGUDZQODUDH_ptI4wIgp4TMFFBGqr6MDVuWinbj=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMVWxwGgJjvJEidqn3bYDWhjBOiQKM1OIh14btbtNRobJf1CPiISQwlfXb5tcRvf6rCR_aYJgZfV_B5uwypXgDo9_EgFYCD38WmbbQDsRQ918c=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMju6-VKJPC7lWqPsBfd2Pt7q-WCl317BcXNJVdieNAmuadhZQeip91V7wkIn4ZznJT_iqjLBG7RSx3ESVYSm-DhwXSNtsmr4ZsUJb1WTc-r8s=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOslIVYs-lPk8EHq5hP6ktdJRbFSjCj_36HpXDupg7iuiIDG4VrjyRoQyYqhsVQjBC-Z2ic1S1jf56cXE-dGbososjV6eHSbjAaheoZ0rUWKWU=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOKOnYKeGQvjghLDM-d95Mc-UjUaGur2_cAgrXPG5x_MD4cru_q9Cs13s5PRRDa1m2lRNK_rh2wf4GnxE2gOhUHUhiFZerHy5CWj6B74cHOICE=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMVztZEmbWP_vO_cAThgoXuxS2WXORUYHBKdgC541sjRTr1i2976XtjjGltwOO4QOhN1xT3a02mInNOaq9OAMlscMrHk2cpv-aWcVT2DfvXOHA=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOnhjBTj_o8bYuIzkL466ErLwbwI-gHn8vAatnBAYVVSzRdl6SC91BYMqljR9gkHaMBkWB8Fl8U6bT86bq_Q8s1h90T72LqNDsYTwI7Pa9hv8E=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMNGYvyvcoIc27IFkwnSP3jVjTdCIApE2uXq_bz17_nneHtxNr6GzIeKdkdrm5BRA_EZNNBl3mbnXuKNAgYEFQqnzWO8Fne9sGfkqZ9JSBGI10=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM8AjYlfhO8Bk34WQvDjhfvBrlkfv3amKjC7hbyPFtN_i9bCLSEn5rGA5wMcKsSRE3phFsf3Ic-u-MJJRK54emA4CNyROMJz2T0UJG0UCFQGwk=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBO6cYl24qm0DFozzVd4PCggU3qn6GmPKYNbqY-QZ8VoCzOqqbErKQIClS_gVXy2KZ9Req5xZyLu06m4vfd26dZ0pgaxPXhl6lD4R5DnCbLsxDI=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNlkHdzOvQpB1liNOlO3mVjt4hsIFUopWi9Nxkmum1V9KLpmd0wo4gplfxswY804KGkmDndEpHd7RSSsIw-UcjQ2OOAnnIcm86pqEu94qbEtMgk=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM8zc3_ZJll17_hIj4AWSCk4HIeB82iVPuZ6u4C74Bg08MX1-TF1d5vhGKMssgIz0qHbBo9DRpq-pa4kyhUwLXPrOjm5kjZO3shIm2aVpgbrIKX=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMm4QavnHYMvl1iwp8E9_EH6oWYxm5XEwQkf76kZbL0UFUUZfuIcqTkcP1ZRQSrXvNJazp47y1JN4e-SfUVWHr3VCo21fMmvyrmPp6L349-3J_s=s1200" loading="lazy" alt="Me with Mark Wagner and Dennis Yu on the Acatenango trail — Nick's behind us with the pack horses · December 6, 2026." />
-              <figcaption>Me with Mark Wagner and Dennis Yu on the Acatenango trail — Nick's behind us with the pack horses · December 6, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/trail-thumbs-up.webp"><img src="assets/gallery/trail-thumbs-up-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a red Georgia tank top on the Acatenango trail, a trekking pole in each hand, both thumbs up." /></a><figcaption>2:10 pm, December 6. Both thumbs still up.</figcaption></figure>
+            <figure><a href="assets/gallery/stump-dead-pines.webp"><img src="assets/gallery/stump-dead-pines-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me standing on a tree stump beside the trail, dead pine trunks rising out of the brush behind me." /></a><figcaption>On the stump, from farther back.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-trail-dog.webp"><img src="assets/gallery/trio-trail-dog-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me, Mark Wagner and Dennis Yu standing on volcanic sand above the clouds, a dog in front of us and Nick walking up behind." /></a><figcaption>Me, Mark Wagner and Dennis, plus a trail dog. Nick is coming up behind us in the purple shirt.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-above-clouds.webp"><img src="assets/gallery/trio-above-clouds-560.webp" width="560" height="525" loading="lazy" decoding="async" alt="Me, Mark Wagner and Dennis Yu side by side in front of a bank of clouds." /></a><figcaption>Me, Mark and Dennis, 3:22 pm. The clouds are below us now.</figcaption></figure>
+            <figure><a href="assets/gallery/rest-wide.webp"><img src="assets/gallery/rest-wide-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick in a purple shirt and me in a red tank top on the rocks above the clouds, a big green backpack beside me, hikers looking out over the clouds." /></a><figcaption>A break on the rocks with Nick. The green pack is mine.</figcaption></figure>
+            <figure><a href="assets/gallery/water-fuego.webp"><img src="assets/gallery/water-fuego-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me drinking from a water tube on the trail with the cone of Volcán de Fuego behind me in thin cloud." /></a><figcaption>Water stop, with Fuego straight ahead.</figcaption></figure>
+            <figure><a href="assets/gallery/pines-with-nick.webp"><img src="assets/gallery/pines-with-nick-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick and me between twisted pines on the trail, another hiker in the foreground." /></a><figcaption>Almost hidden in the pines with Nick, 5:10 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/twisted-pine.webp"><img src="assets/gallery/twisted-pine-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick and me with our trekking poles under a twisted pine, the volcano’s slope hazy behind us." /></a><figcaption>With Nick under a very twisted pine.</figcaption></figure>
+            <figure><a href="assets/gallery/golden-hour-trail.webp"><img src="assets/gallery/golden-hour-trail-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me on the trail at sunset making a peace sign, other hikers walking ahead through the dust." /></a><figcaption>Golden hour on the trail, December 6.</figcaption></figure>
+            <figure><a href="assets/gallery/golden-hour-close.webp"><img src="assets/gallery/golden-hour-close-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in profile with the setting sun lighting the edges of my hair, dust and hikers behind me." /></a><figcaption>Low sun and trail dust, 5:31 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/sunset-with-nick.webp"><img src="assets/gallery/sunset-with-nick-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a red tank top next to Nick, who is wearing a purple hooded jacket and face covering, with an orange sunset over the clouds." /></a><figcaption>Me and Nick at sunset. He dressed for the cold. I did not.</figcaption></figure>
+            <figure><a href="assets/gallery/dark-ridge.webp"><img src="assets/gallery/dark-ridge-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a gray shirt and dark pants standing on a dark ridge at night, trekking poles on the ground beside me." /></a><figcaption>6:38 pm and fully dark. Poles down, sleeves on.</figcaption></figure>
+            <figure><a href="assets/gallery/fuego-erupting.webp"><img src="assets/gallery/fuego-erupting-560.webp" width="560" height="995" loading="lazy" decoding="async" alt="Me making a peace sign at night while Volcán de Fuego throws sparks and glowing lava behind me." /></a><figcaption>7:44 pm. Fuego going off right behind me.</figcaption></figure>
+            <figure><a href="assets/gallery/lava-with-nick.webp"><img src="assets/gallery/lava-with-nick-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me smiling next to Nick in his purple jacket and headlamp, a red eruption cloud over Fuego behind us." /></a><figcaption>Me and Nick, with Fuego doing the lighting.</figcaption></figure>
+            <figure><a href="assets/gallery/first-light.webp"><img src="assets/gallery/first-light-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a dark hooded jacket with a camera around my neck at first light, a volcano cone and city lights behind me." /></a><figcaption>5:45 am, December 7. First light, with Volcán de Agua behind me.</figcaption></figure>
+            <figure><a href="assets/gallery/sunrise-arms.webp"><img src="assets/gallery/sunrise-arms-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me on a dark volcanic slope at sunrise with one arm raised and the other pointing at a volcano cone above the clouds." /></a><figcaption>5:58 am. One arm for the sunrise, one for Volcán de Agua.</figcaption></figure>
+            <figure><a href="assets/gallery/mountain-shadow.webp"><img src="assets/gallery/mountain-shadow-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in purple and me in black on a rocky slope at sunrise, the wide triangular shadow of the mountain stretching over the valley behind us." /></a><figcaption>Early light with Nick, December 7. The big blue triangle behind us is the mountain’s own shadow.</figcaption></figure>
+            <figure><a href="assets/gallery/dennis-fuego-morning.webp"><img src="assets/gallery/dennis-fuego-morning-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Dennis Yu in a gray hoodie and me in a dark jacket making hand signs and faces with Volcán de Fuego right behind us in the morning." /></a><figcaption>7:26 am with Dennis, and Fuego behind us looking innocent.</figcaption></figure>
           </div>
 
           <p class="signoff">— Lukas</p>
@@ -765,7 +659,7 @@
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
-          <time datetime="2026-12">December 2026</time>
+          <time datetime="2026-12-11">December 11, 2026</time>
         </div>
 
         <div class="body">
@@ -782,7 +676,7 @@
             <figcaption>Las Antorchas, Antigua. Dennis is front right. The title of this post is not exaggerating about the steak boards.</figcaption>
           </figure>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-icecream-group.jpg" width="1400" height="1867" loading="lazy" alt="Me at left with Dennis in a blue polo shirt, holding ice-cream cups with our hiking group inside an ice-cream shop in Antigua." />
             <figcaption>Ice cream with the group in Antigua — me at left, Dennis in the blue polo. Recovery is a team sport too.</figcaption>
           </figure>
@@ -791,14 +685,14 @@
 
           <p>Cross into El Salvador and the adventures just changed shape. On December 9, the three of us were standing on a crater rim, looking down at a green crater lake steaming below us. Different country. Same team. Same answer to "should we climb it?" — obviously yes.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/trio-crater-rim.jpg" width="1320" height="1760" loading="lazy" alt="Dennis at left, me in the middle, and my brother Nick at right, standing on a crater rim in El Salvador with a green crater lake below us." />
             <figcaption>On the crater rim, December 9 — Dennis at left, me in the middle, Nick at right. The lake down there is really that green.</figcaption>
           </figure>
 
           <p>Then it was back in the car, windows down, figuring out the day as it came — which is how most of this trip worked. Somebody spots something interesting, we stop, we check it out. That's not a detour. On a trip like this, that IS the itinerary.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-car-coffee.jpg" width="1320" height="1760" loading="lazy" alt="Me in the back seat of a car, holding up a branch covered in ripe red coffee cherries." />
             <figcaption>Road life, December 9: me in the back seat with a branch of ripe coffee cherries. El Salvador grows the good stuff.</figcaption>
           </figure>
@@ -810,7 +704,7 @@
               <img src="assets/trio-lake-coatepeque.jpg" width="1320" height="990" loading="lazy" alt="Dennis at left, my brother Nick in the middle, and me at right, standing on a deck above Lake Coatepeque in El Salvador." />
               <figcaption>Above Lake Coatepeque, December 9 — Dennis at left, Nick in the middle, me at right.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/coatepeque-prune-hands.jpg" width="1320" height="1760" loading="lazy" alt="Four wrinkled, waterlogged hands held out over green turf after our long swim in Lake Coatepeque — my hands at left, my brother Nick's at right." />
               <figcaption>Four hands after the swim. Prune level: professional. Zero regrets.</figcaption>
             </figure>
@@ -823,22 +717,22 @@
           <p>By the ruins, the souvenir stalls got us. Replica clay masks on every wall, jade carvings, obsidian — and yes, we tried the masks on. When a mask makes you look like an ancient king and a skeleton at the same time, you try it on. Those are the rules.</p>
 
           <div class="duo">
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/tazumal-masks-wall.jpg" width="1320" height="1760" loading="lazy" alt="A wall of replica clay Maya masks and painted plates at a souvenir stall by the Tazumal ruins in Chalchuapa, El Salvador — I could have looked at these all day." />
               <figcaption>The mask wall at the stalls by the Tazumal ruins, Chalchuapa. Every single one of these faces has seen things.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/tazumal-jade-table.jpg" width="1320" height="1760" loading="lazy" alt="A market table covered with jade carvings, stone figures, and souvenir knives at the stalls by the Tazumal ruins — I wanted half of it." />
               <figcaption>Jade carvings and souvenir knives on the stall table. The knives fly home in checked bags — some problems you solve in advance.</figcaption>
             </figure>
           </div>
 
           <div class="duo">
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/tazumal-market-holding-mask.jpg" width="1320" height="1760" loading="lazy" alt="Me holding a replica clay mask in both hands at a souvenir stall by the Tazumal ruins, looking it over." />
               <figcaption>Me, inspecting a replica mask like a professional. Verdict: extremely haunted, in a good way.</figcaption>
             </figure>
-            <figure class="story">
+            <figure class="story tall">
               <img src="assets/tazumal-market-mask.jpg" width="1320" height="1760" loading="lazy" alt="Me at a souvenir stall by the Tazumal ruins, holding a replica clay skull mask up over my face, my Olympus camera hanging from my neck." />
               <figcaption>Trying on the skull mask at the stalls. The camera around the neck really completes the ancient look.</figcaption>
             </figure>
@@ -848,134 +742,46 @@
 
           <p>We swam at the Malacatiupán hot waterfall, and that one I keep telling people about. It's a waterfall, but the water is hot — you swim in it like a natural hot tub with falls pouring into it. After days of hiking, driving, and ruins, getting into that warm water was exactly what our legs needed. Yes, people jump in from the top. Yes, we were those people. If you ever go to El Salvador, put it on your list.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/waterfall-malacatiupan.jpg" width="1320" height="1760" loading="lazy" alt="The twin falls of Malacatiupán pouring into a wide pool in El Salvador, with a lone figure standing on the rim at the top — that's me, deciding." />
             <figcaption>Malacatiupán, December 10 — twin falls, one warm pool, and a tiny figure up on the rim deciding whether to jump. (Jump.)</figcaption>
           </figure>
 
           <h3>Last morning: the ocean gets a vote.</h3>
 
-          <p>In El Tunco, we took a surf lesson. I won't claim I'm good at it — the ocean won more rounds than I did — but I got up, and that's what counts. There's no better way to end a trip than salt water and falling down laughing.</p>
+          <p>In El Zonte, we took a surf lesson. I won't claim I'm good at it — the ocean won more rounds than I did — but I got up, and that's what counts. There's no better way to end a trip than salt water and falling down laughing.</p>
 
-          <p>Here's the part that makes this trip mean more to me than a vacation. Around December 27, I ship out to Army basic training. This was my last big adventure before that — my last stretch of days with no schedule but the road, spent with my brother and a friend who started the week as a stranger in our hiking group and ended it as family. I don't know exactly what basic training will be like. I know it'll be hard. And I know I'm going into it with a full tank: two volcanoes, a crater lake, ancient ruins, a hot waterfall, and an ocean attempted.</p>
+          <p>Here's the part that makes this trip mean more to me than a vacation. On December 27, I ship out to Army basic training. This was my last big adventure before that — my last stretch of days with no schedule but the road, spent with my brother and a friend who started the week as a stranger in our hiking group and ended it as family. I don't know exactly what basic training will be like. I know it'll be hard. And I know I'm going into it with a full tank: two volcanoes, a crater lake, ancient ruins, a hot waterfall, and an ocean attempted.</p>
 
           <p>If you want to read about my sister Isabella, Nick wrote about her on <a href="https://nicksantosuosso.com/">his page</a> — it matters to our whole family, and it's worth your time.</p>
 
           <p>When I'm back from training, there will be more mountains. That's a promise I'm making to myself as much as to anyone reading this.</p>
 
-                    <h3>Gallery: El Salvador, day by day</h3>
+          <h3>Gallery: El Salvador, day by day</h3>
 
-          <p>Tazumal’s Maya pyramids near Chalchuapa — jade and obsidian in the market stalls outside — then the Malacatiupán hot waterfall, and finally El Tunco, the surf town where the trip ended on December 11.</p>
+          <p>Tazumal’s Maya pyramids in Chalchuapa, then the Malacatiupán hot waterfall, and finally the ocean at El Zonte, where we took our surf lesson on December 11.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOTqQkJFFhrTyEqWxe96O8e8pKbHZ6U-_M0qn3EzgfCsfpNq_wThmHUUPXZSIQylV7veibPO1KTCouW8jTMa5dzyyx7M1XV-7Zs9DVZVme0dcw=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNkCxAsDIq3zoscTtJnBR1OR_lfa0nJ48lZ6d25zxgDrGp8Nji-px0AOOCsjk_DNwcPqf0XFE7BKXI5m7dUtXEmnn0C5Op_InpmEVfuKj9eNXA=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOjaViSaXjOh2vJZr8PtF3tm3NKYig8_XFg-7evyoUXwEA-b6rSZ5jAqXG1R01pB7ctWU6KPGZWhDt7Kcce7DXKaMEaNCRBQhsG3DGvgK_ahfQ=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPQk8aEeHXC_nKabQ2_rHObJXH_CkD59FTPcN5qJt2JsXq6F3NLZdrVo5W1Wig0J9n9mgoDxed_uBke9hFFGPziMjNarLxQOdbCy--kqiLE5Ho=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMiAmLiaxTiIzeBVjk5zaJvHkEoa3jBrkTISGuBlolaoC7NZfmNdOKVwQ0-hqIt-EKxm75PGsgiEjTM3dEQefTPPzYveY9O4ggd4f7LgaC24ys=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMB2NHTDFulqkDvkq7qMoXu6QC74gfPuOIDw9MTiGySPke4SMCYIFB2oh4nVjfjUYdGvyCzSRC5nuS1ffeIy422S211fexNW3GWSam7NhU3Ci0=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMb5-NA1CenrLWChLJYlk15h24tjmZ_NKQ3OiQlOOmbW95Bx34RSJWHBD13Ohu2SDH_NRtYpPXEJQv2wnpI268Avlm0QcNydvfEHYRU2OSD7hI=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMcglgbDd5wraTgpDTDPEVi48IFWi0VSqHiHw0Dg-_kVgGL0uMkuTD6MwuLwEXvTJQbQhgxwoweM_iX60SHKDEomCuOoWjEibrDOJJqkQYUc4c=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPgBoBcwo0Ph7JvYQ2rVPM5AGsMa8mAatzfK6C1eHtrWbGsNpGdKmeO7X2eNwT-E5mAUFiJyyeTLw5S7mNgvB4QjzB9LzP9XCxRezJOpbyC_l4=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPOG70eD1ck4CAxCREg-hZvMnCAbpQ91xiHXeOeBTQIjse5ttcHPXn_RJFXqj7CRTGg_WP5uC3E9nLJz8ZIgIgNqP7n03LZerzqdWwZQyvsBxw=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNorinZZKhLh90AfXF6HwWSebUZIEmuLOd7RxJi1Dd9sgZCx2MziMYE7vCk3jClvAGVH67hJ4sEQkR0BIk1nl35DeBhWOz_1ryr-c0ZA0Nmqtg=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP5-TjNN6Uk7M01NvDkmAJMTQPQXJ1T6NaOK8lixIuRg9HCANUeWxImThN_df5lnKAwHs-WJRDm9JYwmlCpgbifEDR7_gpHS6igSQQn_Bj8iNnu=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP2j2ZSY1iziw8g6tV5aktopQITJxGi3cc2KpsjZgFCPTiy0ij5bXBmq235Kj-EbP1kDDplog0M4vLMM0PxG3390_vMxzJd4k63QrZgu4Us64-G=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNCJ_ulkNt8l8k4AXFiDYI-ABfHX5AOOjwNGs-sdy5rtJgmI7bwhJYIu8-Ap5OPxS_18poyNk-Q9bFHxdfSw3N5XtRKhWEE5AoTRrGpaZlhtC_P=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOHliPA4x3xcf3LWR_czYNkZNfnVUmTDJavT9a0rbxy4w9TfVLkvZOoff-NW3yEUSIVcU_8YVhhxYmJhv2hqfL3wcOmQFU76zU24rnJqLjmqHkh=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMt3WmDAwXPLS82RHNvB8JDlh7EJ6y-pSvmwhV6hUo_uL8puOnpITjfXmBwUgnEKMMvskOrZflBN48tYNjbXNyR2a_VyQguI472-qAbtgTTo8TZ=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNMwT4YN2e10ON-l7A_mi9QEsl-9LRE8u8WzVgvPnit9xf4C4F-P0pI-jH0hJXVnDXMExMTjgNWGv37SHujBMJrekpWdNo8SkIhXUPAURwwJEqd=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPl7woVlfo7kfQKcfhGqa8szqgD57ChKU4Y8nzQbO29nTxsBmGkrLE69u5YrpkCQPzOXTzRB9NHa1d4Jo-TFewCIqLg4zT5obxabkVda8nyH09Q=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOKdthlTHK4g_utrjCHe_wyI_g4EfxOS9pP1Dtf5rJieE0i7E7ycrBdPLxC43CynSlrgAKwuWaCLdidJEbFx5vwyuuhUvIkoPzFXomrJ8hxwGhd=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPuMzzSOLJh-bSIJWk59Y6v-hOV3TeZXJwnusaLsbPvnPOovvp4ES7JXvQkz_IVYi-zEQfAIV2N0zrC7XNfFDpCO2k1-56BgGHY2e7MaVXTBVh6=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPJtEE2S5XTUz_5TAULUF70Zy3XQ4cXY9uLaxE-E0XGHCIMpOxKtwb29UBpjy8LxjySw37t0no1YyO3G1BpsUViZ_syAgwtD0TYfHl12caBDHKd=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNjBhgGvhJVK82x31I_Ms-wbOAeWdN3amkzZZ6Y7TPJH2GmI58gbGQcirqEJg2BlK9Dk9wo0GsSsnpz1Oin7sxsBBg93TJhKlUG-VrJ4MfnHiMB=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/tazumal-brothers.webp"><img src="assets/gallery/tazumal-brothers-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in a cream shirt and me in a blue T-shirt making peace signs on the grass in front of the Tazumal pyramid." /></a><figcaption>Tazumal, December 10, 10:26 am. Nick in cream, me in blue.</figcaption></figure>
+            <figure><a href="assets/gallery/tazumal-wall.webp"><img src="assets/gallery/tazumal-wall-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me and Nick walking past a stone wall below the stepped pyramid at Tazumal." /></a><figcaption>Walking the edge of the pyramid with Nick.</figcaption></figure>
+            <figure><a href="assets/gallery/tazumal-peace.webp"><img src="assets/gallery/tazumal-peace-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick making peace signs beside low stone ruins with the Tazumal pyramid behind us." /></a><figcaption>Two brothers, two peace signs, one very old pyramid.</figcaption></figure>
+            <figure><a href="assets/gallery/tazumal-steps.webp"><img src="assets/gallery/tazumal-steps-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me standing in front of the stone steps of the Tazumal pyramid with a camera around my neck." /></a><figcaption>Me at the foot of the steps.</figcaption></figure>
+            <figure><a href="assets/gallery/tazumal-wide.webp"><img src="assets/gallery/tazumal-wide-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me and Nick small in front of the wide stone steps and pyramid at Tazumal." /></a><figcaption>With Nick, from far enough back to see how big the place is.</figcaption></figure>
+            <figure><a href="assets/gallery/museum-necklaces.webp"><img src="assets/gallery/museum-necklaces-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick and me leaning over a glass case of ancient stone necklaces in the Tazumal museum." /></a><figcaption>Old necklaces in the museum case at Tazumal.</figcaption></figure>
+            <figure><a href="assets/gallery/mask-stall.webp"><img src="assets/gallery/mask-stall-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick from behind looking at a wall of clay masks at a souvenir stall." /></a><figcaption>The mask stall outside the ruins. Every one of them was looking back at us.</figcaption></figure>
+            <figure><a href="assets/gallery/souvenirs.webp"><img src="assets/gallery/souvenirs-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me holding a souvenir club and a carving at a market stall while Nick looks at the masks." /></a><figcaption>Souvenir shopping: a club in one hand, a carving in the other.</figcaption></figure>
+            <figure><a href="assets/gallery/casa-blanca.webp"><img src="assets/gallery/casa-blanca-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind looking up at the grass-covered pyramid at the Casa Blanca ruins." /></a><figcaption>Casa Blanca, noon. The pyramid is under all that grass.</figcaption></figure>
+            <figure><a href="assets/gallery/river-malacatiupan.webp"><img src="assets/gallery/river-malacatiupan-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in the foreground and me with a camera on the rocks beside a fast river at Malacatiupán." /></a><figcaption>The river at Malacatiupán, 1:43 pm. Nick up front, me with the camera.</figcaption></figure>
+            <figure><a href="assets/gallery/in-the-pool.webp"><img src="assets/gallery/in-the-pool-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick and me swimming in a pool between rock walls with twin waterfalls behind us." /></a><figcaption>In the pool, with the falls behind us.</figcaption></figure>
+            <figure><a href="assets/gallery/warm-water.webp"><img src="assets/gallery/warm-water-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick laughing and me smiling in the water, both making peace signs, waterfalls behind us." /></a><figcaption>Nick and me in the warm water.</figcaption></figure>
+            <figure><a href="assets/gallery/on-the-rock.webp"><img src="assets/gallery/on-the-rock-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me standing and Nick sitting on top of a tall rock, seen from the water below." /></a><figcaption>Up on the rock with Nick, 2:41 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/arms-out-falls.webp"><img src="assets/gallery/arms-out-falls-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind with my arms spread wide on a rock in front of the twin falls of Malacatiupán." /></a><figcaption>Arms out at the falls, 2:56 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/pacific-morning.webp"><img src="assets/gallery/pacific-morning-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind on a cobblestone path looking out at the Pacific Ocean." /></a><figcaption>The Pacific, 7:59 am, December 11.</figcaption></figure>
+            <figure><a href="assets/gallery/ocean-breakfast.webp"><img src="assets/gallery/ocean-breakfast-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me taking a phone photo of my breakfast next to Nick, the ocean behind us." /></a><figcaption>Breakfast by the ocean with Nick.</figcaption></figure>
+            <figure><a href="assets/gallery/walking-in.webp"><img src="assets/gallery/walking-in-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind carrying a green surfboard into the waves next to my surf instructor." /></a><figcaption>El Zonte, 9:37 am. Walking in with the board.</figcaption></figure>
+            <figure><a href="assets/gallery/waiting-for-a-wave.webp"><img src="assets/gallery/waiting-for-a-wave-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me sitting on a surfboard in calm water with my instructor beside the board." /></a><figcaption>Waiting for a wave.</figcaption></figure>
+            <figure><a href="assets/gallery/coming-back-in.webp"><img src="assets/gallery/coming-back-in-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in the foreground and me farther ahead walking back to the beach at El Zonte." /></a><figcaption>Coming back in. Nick is closest; I’m up ahead in the white shorts.</figcaption></figure>
+            <figure><a href="assets/gallery/flight-home.webp"><img src="assets/gallery/flight-home-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick in airplane seats next to the window, Nick making a peace sign." /></a><figcaption>On the plane, December 11. Nick got the window.</figcaption></figure>
           </div>
 
           <p class="signoff">— Lukas</p>
@@ -993,7 +799,7 @@
         </div>
 
         <figure class="hero">
-          <img src="assets/lukas-fuego-glow-night.jpg" width="1200" height="1600" alt="Me with my brother Nick on Acatenango at night, Volcán de Fuego erupting red against the dark behind us." />
+          <img src="assets/lukas-fuego-glow-night.jpg" width="1320" height="2347" alt="Me with my brother Nick on Acatenango at night, Volcán de Fuego erupting red against the dark behind us." />
           <figcaption>Fuego after dark, from our side of the saddle. The volcano did most of the work in this photo. I just had to be awake, cold, and pointing the right way.</figcaption>
         </figure>
 
@@ -1012,55 +818,17 @@
 
           <p>Basecamp sat around 3,600 meters and the summit at 3,976 — cold, thin air, and a front-row seat to Fuego doing its thing all night. These are the frames around the climb: trail, camp, summit light.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOln8NBSc9uM_2NW1kmuh4a_ZHkebMjB0nTbJ5fXrEVPM4RrV5sqkWvU2IGf_Nx4SZ0tPU_vQAzRR22DcOSNoMDhLQmE47o6lb3z8oUtknewFQ_=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM6d-TSUXcqEIA490Jqs1b6QrYSJKkpWyIFBba11zwBsdP7qt1dz23piZskz6HF8GAa-27l7X33L3E4Gu9GcsarO_q8IbPNq1U3I2ufmw3T2BxO=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM-WkopeJvjRayMSX5wkkPnuG83aLlZE7NUQDTC5HVZLoOYHcmucRlwIA9nTzpOAhu0VKZkXqiUpCJcLdBjwHjXJ3hjRBHvKBg-X5UJf_8XiHr0=s1200" loading="lazy" alt="Me with Mark Wagner and Dennis Yu on the Acatenango trail, Guatemala · December 6–7, 2026." />
-              <figcaption>Me with Mark Wagner and Dennis Yu on the Acatenango trail, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMXKg55AiTJ17nZDZ1tw_ZvuYPZzSdXZzzTh4FSuwOfA5dN1kHZ820Wxy0_hL21UPPqlNKGzq5O47IjjYWZVyZleP9wDi_938xWD8JBred_184d=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNd7NHHhxgKyqMx_JGWg2MeUQ3SmmrU6mwpv-aasa8Tbw6B-al9r3PJw1gt-NUaANSW1Ctt2oNxtFDeP3Pjx3QcRz6plAfXM-8TwgzKqDPY2nc=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOElZVpI4CKQ3OW5KtVsTasB_My3jBLZ2zDLL53tdP3YbpgFQQj3lL0mP7uu1sQra_yN4vEkwX9oG2raglJCNAbfBN_9aCiAhQujABBacuA2IA=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMnwTf606Z_-cYDvj9a9opc7NHwgdHXdJSamnlFLF3Z2vihufLHFcmk3zBaHHbBawTmxQzknR_prAFU8_ZufXchh0yCxSDK9dlYUDoB-bkfiuY=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNk113PjCRnr61tayODkePqWveqik9-UvRUUe-GDDomidBzNXERRuycoRIr5BveFEYkOm0PjlyqK_CDVG11hyK9GWOXH0WHBF_V3E2bYTS4ZXs=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNiACWn_QzptNV2dSK6GivfF_s8AELGYNcL_ACIPMnwtiX5qzwdusggYSqjWi3cMjl8yZ17nU8szuwXnl3rSkpwS0f5z9iiev6b116gph7djUY=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMobv98NRnBOTXKpU3XvRG_OkCFwRWiRtYSW7O61sVFjf7wTbhr6d92xAj76WRlSTWsCJzqYUc6X1-BD7DCFBPjMCI_Q8VMOr9n1NAir_xzxHK9=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/sunglasses.webp"><img src="assets/gallery/sunglasses-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Mark Wagner and me both adjusting our sunglasses on the trail while Dennis Yu looks at us, clouds below." /></a><figcaption>Mark and me fixing our sunglasses at the same time. Dennis, waiting.</figcaption></figure>
+            <figure><a href="assets/gallery/break-above-clouds.webp"><img src="assets/gallery/break-above-clouds-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick and me sitting on the rocks at a rest stop, both looking at the camera, clouds behind us." /></a><figcaption>Nick and me above the clouds, 3:34 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/fuego-through-pines.webp"><img src="assets/gallery/fuego-through-pines-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me with trekking poles in front of Volcán de Fuego, pines on both sides and mist on the slope." /></a><figcaption>Fuego between the pines, just before 4 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/dust-and-sun.webp"><img src="assets/gallery/dust-and-sun-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me holding a peace sign on a dusty trail with the sun setting over the clouds behind me." /></a><figcaption>Dust, sun and a peace sign, 5:31 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/last-sun.webp"><img src="assets/gallery/last-sun-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in his purple hooded jacket with an arm around me, the last of the sun on the horizon." /></a><figcaption>Me and Nick, with the sun almost gone.</figcaption></figure>
+            <figure><a href="assets/gallery/olympus-sunrise-trio.webp"><img src="assets/gallery/olympus-sunrise-trio-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="A close selfie of me in a hood, Mark Wagner in a headlamp and Dennis Yu in a red hood, with a volcano outlined against an orange sky." /></a><figcaption>Shot on my Olympus at arm’s length: me, Mark and Dennis before sunrise.</figcaption></figure>
+            <figure><a href="assets/gallery/sunrise-crowd.webp"><img src="assets/gallery/sunrise-crowd-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a hood at sunrise with hikers sitting on the ground around me, one of them wrapped in a blanket." /></a><figcaption>Sunrise crowd, December 7. One person brought a whole blanket.</figcaption></figure>
+            <figure><a href="assets/gallery/camera-sunrise.webp"><img src="assets/gallery/camera-sunrise-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me on a dark slope with a camera hanging from my neck and the sun coming up over the clouds." /></a><figcaption>5:58 am, camera around my neck, sun coming up.</figcaption></figure>
+            <figure><a href="assets/gallery/west-side.webp"><img src="assets/gallery/west-side-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me walking near the top of Acatenango with a backpack and camera, a row of blue volcanoes on the horizon." /></a><figcaption>6:01 am, looking the other way from the sunrise.</figcaption></figure>
+            <figure><a href="assets/gallery/olympus-fuego.webp"><img src="assets/gallery/olympus-fuego-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="A selfie of me squinting in a dark hood, with the cone of Volcán de Fuego behind the slope." /></a><figcaption>Also from my Olympus. Me squinting, Fuego behind.</figcaption></figure>
           </div>
 
 
@@ -1072,71 +840,33 @@
 
           <h3>Around town</h3>
 
-          <p>Antigua at street level, and the road days that stitched the trip together — coffee country, long lunches, and nowhere to be until morning.</p>
+          <p>Antigua, then Santa Ana across the border in El Salvador: an arch, a cathedral, and a lot of food.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOgHM4PvW5S8WqeBDIus403PvE8MQDisV3o5H_6G3OsFrN-AQ5qjVlib74JQPJG6EW2uhD6xGK4QPbX-qOzU_OEzZSoTDP6yrQ4nNTCn3DMvw9F=s1200" loading="lazy" alt="Me — the road from Antigua to Santa Ana · December 8, 2026." />
-              <figcaption>Me — the road from Antigua to Santa Ana · December 8, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP59VQ5ap_8Ofi6XRdWRUbVofVUpFbcOVpsfNWBk_f1-b1nlsL34Xfv4e1O099meiFmjtClUszrOQ8OiSC-MbGXhNYyAJX1ais_5FaLdHpReYHp=s1200" loading="lazy" alt="Me and my brother Nick — the road from Antigua to Santa Ana · December 8, 2026." />
-              <figcaption>Me and my brother Nick — the road from Antigua to Santa Ana · December 8, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/antigua-arch.webp"><img src="assets/gallery/antigua-arch-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me, Nick, Dennis Yu and Mark Wagner standing on the cobblestones in front of the yellow Santa Catalina Arch in Antigua." /></a><figcaption>The Santa Catalina Arch in Antigua, December 7: me, Nick, Dennis and Mark.</figcaption></figure>
+            <figure><a href="assets/gallery/tomahawk.webp"><img src="assets/gallery/tomahawk-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me at a restaurant table in Antigua holding up a tomahawk steak by the bone." /></a><figcaption>The tomahawk at Las Antorchas, December 7.</figcaption></figure>
+            <figure><a href="assets/gallery/santa-ana-cathedral.webp"><img src="assets/gallery/santa-ana-cathedral-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me with a camera around my neck and Nick beside me in front of the white Santa Ana Cathedral in El Salvador." /></a><figcaption>Santa Ana Cathedral, El Salvador, December 8, with Nick.</figcaption></figure>
+            <figure><a href="assets/gallery/cathedral-night.webp"><img src="assets/gallery/cathedral-night-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="A selfie of me and Dennis Yu looking surprised in front of the lit-up Santa Ana Cathedral after dark." /></a><figcaption>Santa Ana Cathedral after dark, with Dennis.</figcaption></figure>
+            <figure><a href="assets/gallery/camera-eats-first.webp"><img src="assets/gallery/camera-eats-first-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me looking down into my camera at a restaurant table while Nick looks at the person taking the photo, a plate of food in front." /></a><figcaption>Dinner in Santa Ana. The camera eats first.</figcaption></figure>
+            <figure><a href="assets/gallery/santa-ana-breakfast.webp"><img src="assets/gallery/santa-ana-breakfast-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me, Nick and Dennis Yu at breakfast on a patio with orange juice, coffee and a plaid tablecloth." /></a><figcaption>Breakfast in Santa Ana, December 9, before the volcano.</figcaption></figure>
           </div>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOD5pPOHShi8_ogjNfBmJYEyPOWBRn_9d66LxaRfgx4pgE6LwMc6C8yWVT9xXtbamCF0tIvoneWdiaPX893bhhslV1IIgQ38TB-0hCB4DTdcAT1=s1200" loading="lazy" alt="Me — the road from Antigua to Santa Ana · December 8, 2026." />
-              <figcaption>Me — the road from Antigua to Santa Ana · December 8, 2026.</figcaption>
-            </figure>
 
 
           <h3>El Salvador: lakes, ruins, hot water</h3>
 
-          <p>Then the trip changed countries and changed moods. A crater rim at Cerro Verde in the morning, a lake inside an old volcano by afternoon, Maya ruins standing empty in the heat, a waterfall that runs hot. Every day had a different color palette and I just tried to keep up.</p>
+          <p>Then the trip changed countries and changed moods. A crater rim on the Santa Ana volcano in the morning, a lake inside an old volcano by afternoon, Maya ruins standing empty in the heat, a waterfall that runs hot. Every day had a different color palette and I just tried to keep up.</p>
 
           <h3>South of the border</h3>
 
-          <p>Cerro Verde is a national park of forested crater rims above Santa Ana; Lake Coatepeque fills an old volcanic caldera below it. Tazumal is a Maya site near Chalchuapa, and Malacatiupán is a waterfall that runs hot. One country, four completely different days.</p>
+          <p>The Santa Ana volcano has a green lake in its crater, and Lake Coatepeque fills an old volcanic caldera below it. Tazumal is a Maya site in Chalchuapa, and Malacatiupán is a waterfall that runs hot. One country, and no two stops alike.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPgvILHUjpQD3dD-aeBAtnPaEt9sWQLpHRHrntKnLrnMiyVdlmmZnVDdVyX5xMiT6a8jibz5z-aKjVss-uTT3vi5V9o8Brh0--duPRsQQA6la8=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOOSo1RrARu3ImbMjTTk8sv-S__5jeMjDFxCMenJVK9Gjx1C-lbN85t4syCmLkEzZ0CzmoJl8SwasYochpaHBD9E_5KNG_8A-noTQIyKqt8EOsL=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNhCse98pGrSkQXB4bi38vtIGnUdU8W06SEy_fWa8K5f4JU5U4u6GyF-Lxjwz-1gtjxGbv5K_hFEQiFS3zU5vZqjwXhPFOYWnY6mVGKD8XVmesR=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOpFaRhYYtmEGxEuYxmCLSolqy0N2ZogsKqqZNSTBHqVJQSfHNeWvyTvki0ETayiscN7GQhVmS2c3YdlqISo_yazI09kNnwAuScc5m_6uWME3lz=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM8yYQkWuxCvBT-fqbRt6Ug7wG-T-oprSNuYHBT_o1NE6pEnHWgEaZtvYNaKB1BMlv09h7CS8BGrZ8jYf_2ZUJO50YOcesjUiQBLSyTGr4WGpA=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNFe7kCokn8hs9N-4PTDspuWV5LIDHZUFn0GveQG_iPm4dBDOYGVrcE7f8ELcU22vHlRpUCjJDNzSedJ2cy1fiBZlgZ6nKTy5D2X-_p1hwuyQs=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMVWR1TKR553RBbIe7gQhJaAIDwKrs3J_8MG52sEYLmVor9tdUuwAgAGeM0gJtm6WUn_qQxoo-21d0oB-ntGumKExTpVFjYbY35IW7HUsE4Iok=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMjGTo7Cu5E_OICgbA0THWlcotT7e3Fh8ojX8bMmljrQoHfAcq_OOVft1WnCgStVwWnKpaTKpIsU9ZVQwbYzzIyMorKdXyY0yaB6KuQs5sw7PV7=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/checking-the-shot.webp"><img src="assets/gallery/checking-the-shot-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in sunglasses checking my camera on the crater rim of the Santa Ana volcano, the green lake below." /></a><figcaption>On the rim of the Santa Ana volcano, December 9, checking the shot.</figcaption></figure>
+            <figure><a href="assets/gallery/walking-with-camera.webp"><img src="assets/gallery/walking-with-camera-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me walking across gray volcanic ground with a backpack, my camera in my hand and the cone of Izalco behind." /></a><figcaption>Walking with the camera already out, 11:15 am.</figcaption></figure>
+            <figure><a href="assets/gallery/lookout-from-behind.webp"><img src="assets/gallery/lookout-from-behind-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind on a green metal lookout tower, taking a photo of the view over Lake Coatepeque." /></a><figcaption>Photographing Lake Coatepeque from the lookout tower.</figcaption></figure>
+            <figure><a href="assets/gallery/pupusas-camera.webp"><img src="assets/gallery/pupusas-camera-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me holding my camera at a table with a plate of pupusas while Nick looks over." /></a><figcaption>Lunch above the lake. Pupusas on the table, camera in my hands.</figcaption></figure>
+            <figure><a href="assets/gallery/museum-pots.webp"><img src="assets/gallery/museum-pots-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me taking a photo of old clay pots in a glass case at the Tazumal museum." /></a><figcaption>The museum at Tazumal, December 10, shooting through the glass.</figcaption></figure>
+            <figure><a href="assets/gallery/canyon-frame.webp"><img src="assets/gallery/canyon-frame-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind holding up my camera toward a rocky canyon and pool at Malacatiupán." /></a><figcaption>Framing the canyon at Malacatiupán.</figcaption></figure>
           </div>
 
 
@@ -1149,7 +879,7 @@
       <article class="post" id="coatepeque">
         <p class="post-label">Post No. 5</p>
         <h2 class="post-title">A Crater Rim in the Morning, a Lake by Afternoon</h2>
-        <p class="dek">December 9, El Salvador: we stood on the rim of a volcano at breakfast and were swimming in a lake inside an old crater by lunch. This country does not do boring days.</p>
+        <p class="dek">December 9, El Salvador: we stood on the rim of a volcano in the morning and were swimming in a lake inside an old crater by afternoon. This country does not do boring days.</p>
         <div class="byline">
           <span class="author">By Lukas Santosuosso</span>
           <span class="dot" aria-hidden="true">·</span>
@@ -1159,9 +889,9 @@
         <div class="body">
           <p class="lede">The morning after we came down from Acatenango, we got in a shuttle and crossed into El Salvador. By the next morning, the trip had completely changed its mind about what kind of trip it was.</p>
 
-          <p>December 9 started at Cerro Verde, in the green highlands above Santa Ana, looking across at Ilamatepec — the Santa Ana volcano. You stand on the rim and look down into a crater with a milky green lake sitting at the bottom of it, and the whole country seems to be volcanoes stacked on volcanoes in every direction. Three days after Acatenango, heights had stopped impressing us and started feeling like home.</p>
+          <p>December 9 started in the green highlands above Santa Ana, on the trail up Ilamatepec — the Santa Ana volcano. You stand on the rim and look down into a crater with a milky green lake sitting at the bottom of it, and the whole country seems to be volcanoes stacked on volcanoes in every direction. Three days after Acatenango, heights had stopped impressing us and started feeling like home.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/trio-crater-rim.jpg" width="1320" height="1760" loading="lazy" alt="Dennis at left, me in the middle, and my brother Nick at right, standing on a crater rim in El Salvador with a green crater lake below us." />
             <figcaption>Dennis at left, me in the middle, Nick at right — on a crater rim in El Salvador, green crater lake below. Volcano number three of the trip, if you're counting.</figcaption>
           </figure>
@@ -1177,96 +907,34 @@
 
           <p>We rented kayaks — fifteen dollars each for two hours, which has to be the best deal in Central America — and paddled out toward Isla Teopán. Then we swam. For a long time. Long enough that when we finally climbed out, the evidence was all over us.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/coatepeque-prune-hands.jpg" width="1320" height="1760" loading="lazy" alt="Four wrinkled, waterlogged hands held out over green turf after our long swim in Lake Coatepeque — my hands at left, my brother Nick's at right." />
             <figcaption>Exhibit A: four prune hands after the swim — mine on the left, Nick’s on the right. Nobody wanted to get out. The sunset eventually made the decision for us.</figcaption>
           </figure>
 
           <p>I wrote about the ruins and the waterfall from the next day in <a href="#el-salvador">Post No. 3</a>, and Nick tells his side of this whole trip on <a href="https://nicksantosuosso.com/">his own site</a>. But December 9 is the day I keep coming back to. A crater rim in the morning. A lake by afternoon. Two brothers and a new friend, and nowhere else any of us needed to be.</p>
 
-                    <h3>Gallery: Cerro Verde & Lake Coatepeque</h3>
+          <h3>Gallery: the Santa Ana volcano &amp; Lake Coatepeque</h3>
 
-          <p>December 9 in pictures. Cerro Verde’s rim looks across at Ilamatepec, the Santa Ana volcano, with its milky-green crater lake; below it, Lake Coatepeque fills an old caldera — kayaks out toward Isla Teopán at $15 for two hours, then a swim nobody wanted to end.</p>
+          <p>December 9 in pictures. First the crater rim of Ilamatepec, the Santa Ana volcano, with its milky-green lake. Then Lake Coatepeque, which fills an old caldera below it: kayaks out toward Isla Teopán at $15 for two hours, then a swim nobody wanted to end.</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOeEkWEX0Dl2mk635b7AvMbTfKKiB2pdVmeIGHLMhC3OJGCyOK_peWLUzsXMt1vV76R1QvSGfq-WfzuwU4_pVtBDgdWkZWy51R_YebLB1jpVY8=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOfXBO-tgRMtlL9Caz5RB_1_T0OiiGtuHhwUY8u2SHROrYSsar-AGsWrAkquRY4tZK4RA3uvJaQ5F75yyXmlfvn9TP-Imy6l2b02AiTU9zY8rU6=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPbRr7f2G5q66VzpvUMbHnKw4RBGSWDQzw9_rdK2YsW7jVit-Gy0UZMLwmMAfg-cCLDoJDkc1eIsQ3l0-uhBxNrY5fX91v04UiNDXhfgZoy77FI=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM2Dv3ziirq4EgJVugTPMqZse2-ly5WRWKFjfDq2VFl8Sq0p7j068eJt_8Ef85I06dkFiIxDQ5UsS4RnQE8QXpuzeB0JyCC-pdWB3UcJn9x_m4Z=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBON8kkgrFO3mcrKyC-fqtjOzKQclVu0hfbX68yU4Ch_L6ZLqllynFY244plApFUMnvIfAZ2zZxuauE1PmLjOaGktInbVnIB1QJSk5hAQ4FOqQ78=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOX7vSzaYMdetVPVX-w9PumXCT3SD_cBlTNWgPISpbIagR_7-wcp85K1--_FEFvTXD0c5bZ3UAjYCDDL944plOdPI3SqYG--jQLHKMuY1FUd81P=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMk8LsjRf1LW7-GMAo_YbKTObdrVkiVhIKRqOMg4btmYtOyptZvED5-J3s_-xQORH_Lm-MHct1xT672oxJ8Dbm6u3OG40SG1wAeF0rcHWT7ZczR=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPH0MIPtmVwUF5infnYYDjF2kjJMakq4HHn4vwhlR10-Vt92KBt6bUA_I-ThBmiTrV1RzGVI_m9MB-w_k0kqM5_KkAXOJoBiHwFvTaUeKBWxiEx=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNw77Agt5AYn_zulbeyY4_W6xbz4VADqQ-DYxetpQmExPUhIX0YLlRKZDBMBRkMU4teprnY2_GgaTgARdu3prwwWuOaNCUOPjkr6wBv1-m12DGa=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMgfkcTELlxZ43qTleAUIrMm333YfgYhH4EWkGXG8wwBwNMy7qltoZqH8yaxtvpUCxAt_APHl6oODvXgk9476wn6CWy-daNkGmHQwxeUleBjQfc=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBN1fT1w8JJZPL7BjlBHybjQD1DTXHwzKgz8aQemxlW5uXSIoh8rvKqi7EokxmZ5x9uRsQ9xK65KghlAyTfSJaQNbr3bJfIUZjQTYm-H-6Pyltwi=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBO7icywTz662KYgHUxfSbpOvqrH_MN5nHgtk30fOZvCUeO0HLM9NDSSl-mI7OX02LgEImEZY4JH76NVX58uDfHT0Q8Ms2_IZZ0dzIX-iW5sPQPc=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOX1tWiPeA3HchEQ4-l-bvbwuq8aqhMQuotRqmWnGpHjItXvZtJkUKurnHdmqoxoQb7W9AKcDjYT3zA3HheeoDdK3RKUGmj_CbsWEoy2RhIVC68=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPZWKifn_pB9DTM_P7nG9XZomZj0PPnUhvdtSOXr46FaPWATcYChTp5Oeiut5mZ4cjyjfNLLl6o4BCEMOMXDsP3GqDFtWvyuFjG4BKfZU-X0rRT=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPQCfkgbddgjc_yDXocBqwdgrR33JkCdGhVwr7MZp6ujZ7N8MbXHUu6QjLLOuItuwNcVjktMemcGAwbdOwmhB5Xuc_gOHUVxojZ57_Am3ImYGnd=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPSTMmK6XhHtOMXZCy44OeRl8bUl4-in0KU_MRRYTWuqPtwZzJPoKV1PqhKQ1d71UM_UYEzk3JrwEGkfVk5M-nWR_UG7t7p8DOxkv_ukzY-j37k=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/crater-trail-sign.webp"><img src="assets/gallery/crater-trail-sign-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick with a walking stick and me with a backpack beside a wooden sign that says Sendero al cráter." /></a><figcaption>The start of the crater trail, 9:52 am. Nick has the walking stick.</figcaption></figure>
+            <figure><a href="assets/gallery/on-the-way-up.webp"><img src="assets/gallery/on-the-way-up-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick in sunglasses with an arm around my shoulders on a grassy slope under a blue sky." /></a><figcaption>Me and Nick on the way up, 10:12 am.</figcaption></figure>
+            <figure><a href="assets/gallery/izalco.webp"><img src="assets/gallery/izalco-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me and Nick making peace signs in front of the dark, perfectly shaped cone of the Izalco volcano." /></a><figcaption>That’s Izalco behind us. It looks like a drawing of a volcano.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-izalco.webp"><img src="assets/gallery/trio-izalco-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me, Nick and Dennis Yu on a rocky trail with the Izalco volcano behind us." /></a><figcaption>Me, Nick and Dennis with Izalco behind us.</figcaption></figure>
+            <figure><a href="assets/gallery/both-on-phones.webp"><img src="assets/gallery/both-on-phones-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick both looking down at our phones with the Izalco volcano right behind us." /></a><figcaption>Both of us on our phones in front of a volcano. No excuse.</figcaption></figure>
+            <figure><a href="assets/gallery/green-lake-camera.webp"><img src="assets/gallery/green-lake-camera-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind holding up a camera to photograph the green lake in the Santa Ana crater." /></a><figcaption>Photographing the green lake, 10:56 am.</figcaption></figure>
+            <figure><a href="assets/gallery/rim-with-nick.webp"><img src="assets/gallery/rim-with-nick-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me with a camera around my neck and Nick in sunglasses on the crater rim, the green lake below us." /></a><figcaption>Me and Nick on the rim, 10:58 am.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-crater.webp"><img src="assets/gallery/trio-crater-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick, Dennis Yu and me with our arms around each other in front of the Santa Ana crater." /></a><figcaption>Nick, Dennis and me at the crater.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-crater-wide.webp"><img src="assets/gallery/trio-crater-wide-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick, Dennis Yu and me small in front of the wide crater and its bright green lake." /></a><figcaption>The three of us from farther back, so you can see the size of the crater.</figcaption></figure>
+            <figure><a href="assets/gallery/really-that-green.webp"><img src="assets/gallery/really-that-green-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in sunglasses making hand signs on the crater rim above the bright green lake." /></a><figcaption>Yes, the water is really that color.</figcaption></figure>
+            <figure><a href="assets/gallery/summit-dog.webp"><img src="assets/gallery/summit-dog-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick looking down at a brown dog sitting on the gravel near the top of the volcano, other hikers behind us." /></a><figcaption>A dog at the top of a volcano. Of course we stopped.</figcaption></figure>
+            <figure><a href="assets/gallery/lookout-lake.webp"><img src="assets/gallery/lookout-lake-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me from behind on a lookout tower, photographing Lake Coatepeque far below." /></a><figcaption>Lake Coatepeque from the lookout tower, 12:17 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/tower-with-nick.webp"><img src="assets/gallery/tower-with-nick-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick with his phone and me sitting on the rail of a green lookout tower, volcano cones in the distance." /></a><figcaption>On the lookout tower with Nick.</figcaption></figure>
+            <figure><a href="assets/gallery/lakeside-lunch.webp"><img src="assets/gallery/lakeside-lunch-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick at a wooden table with two plates of grilled lunch on a deck above the lake." /></a><figcaption>Lunch above the lake, 1:57 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/kayaks-open-water.webp"><img src="assets/gallery/kayaks-open-water-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick in a yellow kayak and me in a red one out on Lake Coatepeque." /></a><figcaption>Nick in the yellow kayak, me in the red one.</figcaption></figure>
+            <figure><a href="assets/gallery/kayaks-near-shore.webp"><img src="assets/gallery/kayaks-near-shore-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Me in a red kayak and Nick in a yellow one near the shore of Lake Coatepeque, houses on the hillside." /></a><figcaption>5:06 pm, still on the water.</figcaption></figure>
           </div>
 
           <p class="signoff">— Lukas</p>
@@ -1286,9 +954,9 @@
         <div class="body">
           <p class="lede">I can climb a volcano in the dark. I can swim across a crater lake. Sitting still and talking about my sister Isabella, on camera, knowing people would actually watch it — that was the hardest thing I did on the whole trip.</p>
 
-          <p>Isabella is 21, a year older than Nick and three years older than me, and she's my best friend. She's also facing surgery and a long recovery, and our family is raising support for her care. That's the reason this website has <a href="/isabella/">a whole page for her</a>, and it's the reason Dennis — a man we'd known for four days at that point — sat us down on December 10 and filmed a real interview with each of us.</p>
+          <p>Isabella is 21, two years older than Nick and three years older than me, and she's my best friend. Doctors found two tumors this year, and our family is asking for help with her medical bills. That's the reason this website has <a href="/isabella/">a whole page for her</a>, and it's the reason Dennis — a man we'd known for four days at that point — sat us down on December 10 and filmed a real interview with each of us.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-fuego-night.jpg" width="1200" height="1600" loading="lazy" alt="Me in front with my brother Nick behind me in his purple balaclava and headlamp, at night on Acatenango, with Volcán Fuego erupting and lava flowing in the dark behind us." />
             <figcaption>Me in front, Nick behind me, Fuego erupting all night. Somewhere in that night, a hiking trip turned into something bigger.</figcaption>
           </figure>
@@ -1300,44 +968,22 @@
               <source src="/isabella/lukas-on-isabella.mp4#t=0.12" type="video/mp4" />
               <track kind="captions" src="/isabella/lukas-on-isabella.vtt" srclang="en" label="English" default />
             </video>
-            <figcaption>Me, talking about my sister. Fourteen minutes, no script. Everything I say in it is true.</figcaption>
+            <figcaption>Me, talking about my sister. This clip is 30 seconds from a fourteen-minute interview, no script. Everything I say in it is true.</figcaption>
           </figure>
 
           <p>Nick did his interview too — his is on <a href="https://nicksantosuosso.com/isabella/">his Isabella page</a>, along with his side of all of this. Everything about Isabella's situation, and how to help, lives on <a href="/isabella/">my Isabella page</a> and on <a href="https://dennisyu.com/isabella/">Dennis's page for her</a>. I won't turn this post into an ask. I'll just say this: she's the strongest person in our family, and her brothers are not going to let her go through this alone.</p>
 
-                    <h3>Gallery: the day of the interviews</h3>
+          <h3>Gallery: the day of the interviews</h3>
 
           <p>December 10 — ruins in the morning, and later, the interviews. Some frames from that day:</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBN9trEpOErYwl-1gZSXZch3Me_n7vxIKebGHBxLx8UR_HaIxKh4aJiJ76wnaMy3QuRWz3vkqR_bFXFnjrOWXqE1JUOL9z8DclvtK5I29g0oFkc=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBP_Qh47vrIUnbrXbKV-wq0haiMqzYnC_m6q3ufgAA_59Rjq7ZJvv8yFRULtSJqUpE78ciPTK9pwZ5eFvQuJvT74enZjr0qp0ru70AdAvbQ4Xz0=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNhnfGT0knsJZkRLGdz5A4_viyHVYzZvskePTfAr8-cIzVY4anAnkLDu5-fN_wgGJcBQ6TFLRP7R_OQMk0T14XNifytWPFidij-NYolEhjuj14=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMwiaEUtOGTThPyW-n-XLgtwsdS-PsGj0Lc6XBZfqb41hYWVXiGaaNMvpcAXWKVtu98za2f4k8RY68Z5xAatrFkCqB2n3SV-pxUKVdupoiSiCw=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOz5y76EZTF67-6fCTC4H3Pi0-3A1b5FIcRG7Wh9WD7daAFBsGagX9n9WNRqxW-8o5Wzu7a7Go7E6laDYyg4kCcLpsPX3GDxMznoMedLXpB4hI=s1200" loading="lazy" alt="Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPXArvJWwb29FyEUwNmw-J5SDc2-CI5aWofcx9Y2hkuwnP5ZRfJSyoLaDO9fCPaN0xz3anBjyRoOjDM2qW-silGG3iQlFuSeWBfs9mbHdBK1WWV=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/morning-dec-10.webp"><img src="assets/gallery/morning-dec-10-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in a blue T-shirt at an outdoor table with a striped cloth, holding my phone and looking at the camera." /></a><figcaption>The morning of December 10.</figcaption></figure>
+            <figure><a href="assets/gallery/reading-the-sign.webp"><img src="assets/gallery/reading-the-sign-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick reading an information sign about the Templo Menor at the Tazumal ruins." /></a><figcaption>Reading up on Tazumal with Nick.</figcaption></figure>
+            <figure><a href="assets/gallery/nick-selfie.webp"><img src="assets/gallery/nick-selfie-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="A selfie by Nick with me and Dennis Yu in front of the stepped pyramid at Tazumal." /></a><figcaption>Nick’s selfie at Tazumal: Nick, me and Dennis.</figcaption></figure>
+            <figure><a href="assets/gallery/warm-water-close.webp"><img src="assets/gallery/warm-water-close-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick and me smiling in the pool at Malacatiupán with the waterfalls behind us." /></a><figcaption>The warm water at Malacatiupán, 2:25 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/pupusas-table.webp"><img src="assets/gallery/pupusas-table-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me laughing at a restaurant table covered with pupusas, my camera in my hands." /></a><figcaption>Pupusas, 4:23 pm. Camera still out.</figcaption></figure>
+            <figure><a href="assets/gallery/trio-pupusas.webp"><img src="assets/gallery/trio-pupusas-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Dennis Yu, Nick and me leaning in around a restaurant table with a tray of pupusas." /></a><figcaption>Dennis, Nick and me with the pile of pupusas.</figcaption></figure>
           </div>
 
           <p class="signoff">— Lukas</p>
@@ -1357,7 +1003,7 @@
         <div class="body">
           <p class="lede">I enlisted in the United States Army, and on December 27 I ship out to basic training. I wanted to do something with my life. That's the whole reason, and it's enough.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-sunrise-summit.jpg" width="1320" height="1760" loading="lazy" alt="Me in a hooded jacket at sunrise near the top of Acatenango, a volcano cone rising above the clouds behind me." />
             <figcaption>Sunrise near the top of Acatenango. If I can do that at 4 AM in the freezing cold, I can do what the Army is about to ask of me.</figcaption>
           </figure>
@@ -1366,83 +1012,33 @@
 
           <p>The running doesn't stop, either. My goals are written down so I can't pretend I didn't say them: five miles in 35 minutes. A marathon. An Ironman, someday. The Army is going to build the engine; the goals are mine to finish.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-sunset-portrait.jpg" width="1200" height="1600" loading="lazy" alt="Me in golden sunset light on the Acatenango trail, a sea of clouds behind me, making a peace sign." />
             <figcaption>Golden hour above the clouds, December 6. The trip that started with a bus ride and ended with a family I didn't have before.</figcaption>
           </figure>
 
-          <p>I didn't know it when I got on that bus in Antigua, but the Guatemala trip was the sendoff I needed: a volcano, a crater lake, a pair of shoes I'll never see again, and two people — Nick, who has always been there, and Dennis, who showed up out of nowhere and stayed. Dennis wrote about all of it on his site, <a href="https://dennisyu.com/people/lukas-santosuosso/">here</a>, and Nick's version of the story is on <a href="https://nicksantosuosso.com/">his blog</a>.</p>
+          <p>I didn't know it when I got on that bus in Antigua, but the Guatemala trip was the sendoff I needed: a volcano, a crater lake, a pair of shoes I'll never see again, and two people — Nick, who has always been there, and Dennis, who showed up out of nowhere and stayed. Dennis wrote about all of it on his site, <a href="https://dennisyu.com/isabella/">here</a>, and Nick's version of the story is on <a href="https://nicksantosuosso.com/">his blog</a>.</p>
 
-          <figure class="story">
+          <figure class="story tall">
             <img src="assets/lukas-car-coffee.jpg" width="1320" height="1760" loading="lazy" alt="Me in the back seat of a car, holding up a branch covered in ripe red coffee cherries." />
             <figcaption>One more from the road — coffee cherries on the Ruta de las Flores drive. Proof I did some normal tourist things too.</figcaption>
           </figure>
 
           <p>When I'm back from training, there will be more mountains. That's a promise I'm making to myself as much as to anyone reading this. See you on the other side.</p>
 
-                    <h3>Gallery: favorites</h3>
+          <h3>Gallery: favorites</h3>
 
-          <p>The frames I keep coming back to, from all six days:</p>
+          <p>The frames I keep coming back to:</p>
 
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPaV9ghiTs-747b8yNn4edO-l6Ur1uPS1WqpFQfhdAYPrqx_3zvoopbrUxFSwSF6zQMh3SRwOCI-qs1J3SV9QrPXieaXFpV4S9s0EwwEzgkgttM=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPHWZ2XA62HHAaLRE3kDD1cF_rK7QpH3WzPfSWl4Sh6NPbF7Rf_deD5krhKT6E3F0WIOiHB97nqL2zNoCIhl_oDEil-OhcZf0se2nTJny9hZDTw=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOfVe_C2-J0GBmD_gEWo7FOpB-Rzedfpq_LdQZL2UxN6VnCKo2OlFpZog9C3FyDKhyAUT4f_UxB8FG9q-hSHFQa6miGc9zqLjqI97qcph4KqjM=s1200" loading="lazy" alt="Me — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM7FYDlhPjhL27N4byzig8A011XNRCC38Y0E9CBDhmFj621SP6wIfKcWcmFngBeCUM0b8INteG0Kcsbt-E2DeuNwNtKLLhRDz2T8lRrfctIOFQ=s1200" loading="lazy" alt="Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026." />
-              <figcaption>Me and my brother Nick — Acatenango, Guatemala · December 6–7, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBM03-a8J9W5RxSYLkhWec1NdXMdiK93DWMC_KMYBcAup0Ii-eCUrgnU52jFmPfm3H-23wKKjaHErWg6yjv3w-RNOstL5fSfS5gzKeYcohDUHhA=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOYqVzGpbd1ed4Ny8foMMgoSuEV70J8p4Ag6YASVwHsp5yl_WBjylF0zzqX4WN72zI8NQAvJWnD74BRZRAd9htAoOnOVoWdWeNRKXp8TKu19NGt=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBPYeQ3Obc-Ly80NiI8_w_Zag3rdEIHdtUdIWWdMIZV5dUh4RTd3YNMH4aFFxRazrfmtez2JtZUyO5RdXDyKdiUeHor3DaINkFaMItNOepgJWX2X=s1200" loading="lazy" alt="Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNfsuhxc09AH0cdEj15kbDw8GAXGvXuHRmuj5tpZ3JShqlDyUQ1LMoWtii_GGbH2qI74jvWkPOi0IfJc7Ca3sMi-LqLCdHjJe5pYq3l-cbbGwAh=s1200" loading="lazy" alt="Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026." />
-              <figcaption>Me and my brother Nick — Cerro Verde &amp; Lake Coatepeque, El Salvador · December 9, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBNtygshK9P7YLGk6cOAl68jjFuo727qCE-eY0ae8y994oMuGRDNFb74Ie8x3TbT5gAzLvffFKRhaNRWi7eG39dPO6A_DLvib8O6kRcLJXj-BWo=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBMOo5NeHS2isLI9CJQ1FE7wg157_fJK_b0SkyTuzifwboSXCoXlxYVHgpBjkyrXN6d0Cky78QGO4-5l9L_UBrz-f8H5xlUt5P0o6tHyAcVQaN8=s1200" loading="lazy" alt="Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026." />
-              <figcaption>Me and my brother Nick — Tazumal &amp; the Malacatiupán hot waterfall, El Salvador · December 10, 2026.</figcaption>
-            </figure>
-          </div>
-          <div class="duo">
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOQDEKdyBE3PR7QRD62UqPqyRdozqad87R10XY7ZAJo7oE4-HWic1R9k4mRd49ewAkTZr-Lv24xERWkaa4N7ZRmm_r3WqnWDf6Sac92Z66_C-j_=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
-            <figure class="story">
-              <img src="https://lh3.googleusercontent.com/drive-storage/AJQWtBOiF5mcorZnIOIAYFamIsAkisl503sLDL8SWEkTqI3Zy10-F4gbU4GkDF8lN01TjM21lvlopLy8hM81ZZZSGvsxnJp2gZkv6Hq_Qt7MSU9f1Jku=s1200" loading="lazy" alt="Me and my brother Nick — El Tunco, El Salvador · December 11, 2026." />
-              <figcaption>Me and my brother Nick — El Tunco, El Salvador · December 11, 2026.</figcaption>
-            </figure>
+          <div class="gallery">
+            <figure><a href="assets/gallery/fav-above-clouds.webp"><img src="assets/gallery/fav-above-clouds-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick and me at a rest stop on Acatenango with a tower of cloud behind us." /></a><figcaption>Above the clouds with Nick, December 6.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-sunrise.webp"><img src="assets/gallery/fav-sunrise-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me with both thumbs up on Acatenango at sunrise, a volcano wearing a cap of cloud behind me." /></a><figcaption>Sunrise on Acatenango, December 7.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-coming-down.webp"><img src="assets/gallery/fav-coming-down-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Nick in a purple jacket and me in black on the rocky slope of Acatenango in early light, volcanoes behind us." /></a><figcaption>Me and Nick in the early light, 6:18 am.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-brothers-izalco.webp"><img src="assets/gallery/fav-brothers-izalco-560.webp" width="560" height="420" loading="lazy" decoding="async" alt="Nick in sunglasses with an arm around me, the dark cone of Izalco behind us." /></a><figcaption>Brothers, plus Izalco. December 9.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-green-lake.webp"><img src="assets/gallery/fav-green-lake-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me on the crater rim of the Santa Ana volcano, looking down toward the bright green lake." /></a><figcaption>The green lake one more time.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-red-kayak.webp"><img src="assets/gallery/fav-red-kayak-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me in sunglasses sitting on a red kayak on Lake Coatepeque." /></a><figcaption>Captain of a very small red ship. Lake Coatepeque, 3:41 pm.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-kayak-brothers.webp"><img src="assets/gallery/fav-kayak-brothers-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me and Nick side by side in kayaks making peace signs near the lakeshore." /></a><figcaption>Me and Nick, end of the paddle.</figcaption></figure>
+            <figure><a href="assets/gallery/fav-fried-chicken.webp"><img src="assets/gallery/fav-fried-chicken-560.webp" width="560" height="747" loading="lazy" decoding="async" alt="Me with a chocolate shake behind a very tall plate of fried chicken." /></a><figcaption>What you eat after a volcano and a lake. December 9, 6:56 pm.</figcaption></figure>
           </div>
 
           <p class="signoff">— Lukas</p>
@@ -1492,7 +1088,7 @@
 
       <aside class="about">
         <h2>About this blog</h2>
-        <p>Lukas's full site is still being built, and more stories will land here over time: the running, the climbing, the road trips, the people he meets, and the family he's doing it for.</p>
+        <p>I'm Lukas. I run, I climb things, and this is where my story lives: the trips, the people I meet, and the family I'm doing it for. Meet <a href="/isabella/">my sister Isabella</a>, or read <a href="https://nicksantosuosso.com/">my brother Nick's side</a> of the trip.</p>
       </aside>
     </main>
 
