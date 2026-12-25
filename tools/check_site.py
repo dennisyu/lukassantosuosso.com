@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Check lukassantosuosso.com. Local files by default, --live for the published site. Standard library only."""
-import json, re, sys, urllib.request, urllib.parse
+import json, re, sys, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from pathlib import Path
@@ -15,13 +15,16 @@ bad = []
 
 def fetch(url, method="GET"):
     req = urllib.request.Request(url, method=method, headers={"User-Agent": "Mozilla/5.0 (site check)"})
-    try:
-        with urllib.request.urlopen(req, timeout=25) as r:
-            return r.status, r.read() if method == "GET" else b""
-    except urllib.error.HTTPError as e:
-        return e.code, b""
-    except Exception as e:  # noqa: BLE001 - report any network failure
-        return type(e).__name__, b""
+    for attempt in range(4):  # a network drop on this computer is not a broken page, so try again
+        try:
+            with urllib.request.urlopen(req, timeout=25) as r:
+                return r.status, r.read() if method == "GET" else b""
+        except urllib.error.HTTPError as e:
+            return e.code, b""
+        except Exception as e:  # noqa: BLE001 - report any network failure that lasts
+            error = type(e).__name__
+            time.sleep(1 + attempt)
+    return error, b""
 
 
 class Page(HTMLParser):
@@ -71,7 +74,7 @@ for name, path in PAGES.items():
         elif ref in p.links and "paypal" not in url:
             external.add(url)
     if LIVE:
-        with ThreadPoolExecutor(12) as ex:
+        with ThreadPoolExecutor(6) as ex:
             for url, (code, _) in zip(files, ex.map(lambda u: fetch(u, "HEAD"), files)):
                 if code != 200:
                     bad.append(f"{name}: {url} -> {code}")
