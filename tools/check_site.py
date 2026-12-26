@@ -11,7 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DOMAIN = (ROOT / "CNAME").read_text().strip()
 BASE = f"https://{DOMAIN}/"
-PAGES = {n: n[: -len("index.html")] for n in ("index.html", "isabella/index.html") if (ROOT / n).is_file()}
+_page_files = ["index.html", "isabella/index.html"] + sorted(
+    str(p.relative_to(ROOT)) for p in (ROOT / "posts").glob("*/index.html")
+) if (ROOT / "posts").is_dir() else ["index.html", "isabella/index.html"]
+PAGES = {n: n[: -len("index.html")] for n in _page_files if (ROOT / n).is_file()}
 LIVE = "--live" in sys.argv
 # Wording that must not change until Dennis says so.
 HELD = {
